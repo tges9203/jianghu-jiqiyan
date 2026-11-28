@@ -475,3 +475,14 @@
 - 510〈小僧想當官！〉https://www.oop.tw/areada/a32376912a/a1391457a.html
 - 511〈這還打什麼？〉https://www.oop.tw/areada/a32376912a/a1391458a.html
 第511章全部可見分頁已讀完；其「下一章」連結導向第512章〈招財進寶秘術〉（https://www.oop.tw/areada/a32376912a/a1391459a.html），僅核實標題與入口，不計入閱讀。未以目錄或摘要代替正文，未保存原著全文、引文或劇情摘要。累計完整核實至第511章（第1–47章、第78–511章），第48–77章仍未核實，下一章從第512章接續。
+
+
+- 本次續讀（2026-11-28）：承接 main 最新核實進度，依使用者確認可讀的小說狂人（CZBooks）閱讀器 https://czbooks.net/n/s6j126/，沿章末可見「下一章」導覽，完整閱讀第512–518章，共7個連續正文章節。逐章讀完全部可見正文至章末「本章完」，核對章號、頁面完成及下一章連結；第518章頁尾已確認完整標記，並核實下一章為第519章（只確認導覽入口，不計入閱讀）。章節頁：
+- 512 https://czbooks.net/n/s6j126/s6ffb0gh?chapterNumber=531
+- 513 https://czbooks.net/n/s6j126/s6ffjhj8?chapterNumber=532
+- 514 https://czbooks.net/n/s6j126/s6ffjm4f?chapterNumber=533
+- 515 https://czbooks.net/n/s6j126/s6fff60e?chapterNumber=535
+- 516 https://czbooks.net/n/s6j126/s6fffe8b?chapterNumber=536
+- 517 https://czbooks.net/n/s6j126/s6ffl3le?chapterNumber=537
+- 518 https://czbooks.net/n/s6j126/s6ffl7i2?chapterNumber=538
+第514章與第515章之間，閱讀器曾顯示一則未編章號的作者附頁；未計入正文章數，沿可見導覽接回第515章。第518章可見「下一章」連結指向第519章：https://czbooks.net/n/s6j126/s6ffpn9i?chapterNumber=539。閱讀方式為逐章閱讀完整可見正文，逐頁確認章末與章間導覽；未以摘要、摘錄或搜尋結果代替，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄通用創作分析。累計完整核實至第518章（第1–47章、第78–518章），第48–77章仍未核實；下一章從第519章接續。
