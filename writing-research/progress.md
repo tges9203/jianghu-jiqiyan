@@ -486,3 +486,14 @@
 - 517 https://czbooks.net/n/s6j126/s6ffl3le?chapterNumber=537
 - 518 https://czbooks.net/n/s6j126/s6ffl7i2?chapterNumber=538
 第514章與第515章之間，閱讀器曾顯示一則未編章號的作者附頁；未計入正文章數，沿可見導覽接回第515章。第518章可見「下一章」連結指向第519章：https://czbooks.net/n/s6j126/s6ffpn9i?chapterNumber=539。閱讀方式為逐章閱讀完整可見正文，逐頁確認章末與章間導覽；未以摘要、摘錄或搜尋結果代替，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄通用創作分析。累計完整核實至第518章（第1–47章、第78–518章），第48–77章仍未核實；下一章從第519章接續。
+
+
+- 本次續讀（2026-11-28）：承接 main 最新核實進度，使用者確認可讀的小說狂人（CZBooks）閱讀器 https://czbooks.net/n/s6j126/，依頁面可見「下一章」導覽完整閱讀第519–525章，共7個連續正文章節。逐章核對章號、完整可見正文至「本章完」、頁面完成及下一章連接；第525章已核實下一章導向第526章（只確認入口，不計入本批）。章節頁：
+- 519 https://czbooks.net/n/s6j126/s6ffpn9i?chapterNumber=539
+- 520 https://czbooks.net/n/s6j126/s6ff63p6?chapterNumber=540
+- 521 https://czbooks.net/n/s6j126/s6ff6em6?chapterNumber=541
+- 522 https://czbooks.net/n/s6j126/s6ffo3i0?chapterNumber=542
+- 523 https://czbooks.net/n/s6j126/s6ffo46k?chapterNumber=543
+- 524 https://czbooks.net/n/s6j126/s6ff3kg4?chapterNumber=544
+- 525 https://czbooks.net/n/s6j126/s6ff3419?chapterNumber=545
+第525章的可見「下一章」入口為第526章：https://czbooks.net/n/s6j126/s6ffhlbk?chapterNumber=546。閱讀方式為沿章末導覽逐章讀完全部可見正文，核對章末標記及章間銜接；未以摘要、摘錄或搜尋結果代替，未繞過存取限制，未保存原著全文、引文或劇情摘要，只保留通用創作分析。累計完整核實至第525章（第1–47章、第78–525章），第48–77章仍未核實；下一章從第526章接續。
