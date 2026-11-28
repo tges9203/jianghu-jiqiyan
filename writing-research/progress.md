@@ -84,7 +84,7 @@
 - 合法閱讀來源：縱橫中文網作品頁標示「官方正版」，作者頁列為「賣報小郎君_閱文_10033」；作品頁：https://www.zongheng.com/detail/1379190 。閱讀使用該頁連結的官方章節閱讀器。
 - 本批實際閱讀：依序完整閱讀第12–22章。第12章來源：https://read.zongheng.com/chapter/1379190/89312353.html；第13章來源：https://read.zongheng.com/chapter/1379190/89312387.html；第14章來源：https://read.zongheng.com/chapter/1379190/89312367.html；第15章來源：https://read.zongheng.com/chapter/1379190/89312996.html；第16章來源：https://read.zongheng.com/chapter/1379190/89312328.html；第17章來源：https://read.zongheng.com/chapter/1379190/89312579.html；第18章來源：https://read.zongheng.com/chapter/1379190/89312445.html；第19章來源：https://read.zongheng.com/chapter/1379190/89312843.html；第20章來源：https://read.zongheng.com/chapter/1379190/89312166.html；第21章來源：https://read.zongheng.com/chapter/1379190/89312888.html；第22章來源：https://read.zongheng.com/chapter/1379190/89312850.html。第13–22章頁面字數為2,598、2,403、2,315、2,163、2,833、2,554、2,310、2,613、2,922、2,415字；均核對完整正文和下一章導覽。
 - 閱讀方式：逐段閱讀官方閱讀器呈現的完整正文，核對章名、字數資訊與下一章導覽；不以摘要代替原文，不繞過付費或存取限制，也未保存原著全文。
-- 進度狀態：截至2026-11-28，完整閱讀第1–47章及第78–560章；第48–77章仍未核實，下一章從第561章接續。全書研讀尚未完成。
+- 進度狀態：截至2026-11-29，完整閱讀第1–47章及第78–567章；第48–77章仍未核實，下一章從第568章接續。全書研讀尚未完成。
 
 - 本次續讀（2026-11-25）：依序完整閱讀第23章，官方來源：https://read.zongheng.com/chapter/1379190/89312436.html；閱讀器頁面顯示2,643字，核對完整正文及第24章下一章導覽。閱讀方式仍為逐段閱讀官方閱讀器，不以摘要替代，不繞過付費或存取限制，未保存原著全文。
 
@@ -552,3 +552,13 @@
 - 第559章 https://czbooks.net/n/s6j126/s6flf29c?chapterNumber=580
 - 第560章 https://czbooks.net/n/s6j126/s6flf3mk?chapterNumber=581
 第560章可見「下一章」導覽及頁面標題確認接續第561章：https://czbooks.net/n/s6j126/s6flfed6?chapterNumber=582（僅核實標題與入口，不計入閱讀）。閱讀方式為逐章閱讀完整可見正文，依章末導覽前進並核對章末標記及章間連續性；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄通用創作觀察。累計完整核實至第560章（第1–47章、第78–560章），第48–77章仍未核實；下一章從第561章接續。
+
+- 本次續讀（2026-11-29）：承接 main 最新核實進度，使用者確認可讀的 CZBooks 閱讀器 https://czbooks.net/n/s6j126/，依可見章節目錄與章末「下一章」導覽，完整閱讀第561–567章，共7個連續正文章節。逐章讀完全部可見正文至「本章完」，核對章號、頁面完成及章間銜接；第567章章末導覽確認下一章為第568章，只核對標題與入口，不計入本批。章節頁：
+- 第561 https://czbooks.net/n/s6j126/s6flfed6?chapterNumber=582
+- 第562 https://czbooks.net/n/s6j126/s6fllbm5?chapterNumber=583
+- 第563 https://czbooks.net/n/s6j126/s6fllfbi?chapterNumber=584
+- 第564 https://czbooks.net/n/s6j126/s6fl6nb5?chapterNumber=585
+- 第565 https://czbooks.net/n/s6j126/s6flhcj1?chapterNumber=586
+- 第566 https://czbooks.net/n/s6j126/s6fldoc4?chapterNumber=587
+- 第567 https://czbooks.net/n/s6j126/s6fl199i?chapterNumber=588
+第567章的「下一章」入口為第568章：https://czbooks.net/n/s6j126/s6fl165h?chapterNumber=589。閱讀方式為逐章閱讀完整可見正文，沿可見導覽前進並核對章末標記、章號及下一章入口；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄通用創作觀察。累計完整核實至第567章（第1–47章、第78–567章），第48–77章仍未核實；下一章從第568章接續。
