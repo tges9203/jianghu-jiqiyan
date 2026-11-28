@@ -84,7 +84,7 @@
 - 合法閱讀來源：縱橫中文網作品頁標示「官方正版」，作者頁列為「賣報小郎君_閱文_10033」；作品頁：https://www.zongheng.com/detail/1379190 。閱讀使用該頁連結的官方章節閱讀器。
 - 本批實際閱讀：依序完整閱讀第12–22章。第12章來源：https://read.zongheng.com/chapter/1379190/89312353.html；第13章來源：https://read.zongheng.com/chapter/1379190/89312387.html；第14章來源：https://read.zongheng.com/chapter/1379190/89312367.html；第15章來源：https://read.zongheng.com/chapter/1379190/89312996.html；第16章來源：https://read.zongheng.com/chapter/1379190/89312328.html；第17章來源：https://read.zongheng.com/chapter/1379190/89312579.html；第18章來源：https://read.zongheng.com/chapter/1379190/89312445.html；第19章來源：https://read.zongheng.com/chapter/1379190/89312843.html；第20章來源：https://read.zongheng.com/chapter/1379190/89312166.html；第21章來源：https://read.zongheng.com/chapter/1379190/89312888.html；第22章來源：https://read.zongheng.com/chapter/1379190/89312850.html。第13–22章頁面字數為2,598、2,403、2,315、2,163、2,833、2,554、2,310、2,613、2,922、2,415字；均核對完整正文和下一章導覽。
 - 閱讀方式：逐段閱讀官方閱讀器呈現的完整正文，核對章名、字數資訊與下一章導覽；不以摘要代替原文，不繞過付費或存取限制，也未保存原著全文。
-- 進度狀態：截至2026-11-28，完整閱讀第1–47章及第78–546章；第48–77章仍未核實，下一章從第547章接續。全書研讀尚未完成。
+- 進度狀態：截至2026-11-28，完整閱讀第1–47章及第78–553章；第48–77章仍未核實，下一章從第554章接續。全書研讀尚未完成。
 
 - 本次續讀（2026-11-25）：依序完整閱讀第23章，官方來源：https://read.zongheng.com/chapter/1379190/89312436.html；閱讀器頁面顯示2,643字，核對完整正文及第24章下一章導覽。閱讀方式仍為逐段閱讀官方閱讀器，不以摘要替代，不繞過付費或存取限制，未保存原著全文。
 
@@ -531,3 +531,13 @@
 - 545〈從天而降〉https://www.oop.tw/areada/a32376912a/a1391502a.html
 - 546〈我可以保護你們〉https://www.oop.tw/areada/a32376912a/a1391504a.html
 第546章全部可見分頁已讀完；其「下一章」連結導向第547章〈讓我去嗎？〉（https://www.oop.tw/areada/a32376912a/a1391506a.html），只核實標題及入口，不計入本批閱讀。閱讀方式為逐頁讀完全部可見正文，沿閱讀器下一頁與下一章導覽前進並核驗標題和連續性；只保留通用創作觀察，不保存原著全文、引文或劇情摘要。累計完整核實至第546章（第1–47章、第78–546章），第48–77章仍未核實；下一章從第547章接續。
+
+- 追加閱讀進度（2026-11-28）：承接 GitHub main 最新進度，依使用者確認可讀的 CZBooks 閱讀器 https://czbooks.net/n/s6j126/，沿章末可見「下一章」導覽完整閱讀第547–553章，共7個連續章節。逐章閱讀全部可見正文，核對章號、頁面完成標記及前後章導覽；每章正文均以「本章完」結束，未使用摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文或劇情摘要。章節入口：
+- 第547章 https://czbooks.net/n/s6j126/s6fl9j96?chapterNumber=568
+- 第548章 https://czbooks.net/n/s6j126/s6fl91jg?chapterNumber=569
+- 第549章 https://czbooks.net/n/s6j126/s6flnlah?chapterNumber=570
+- 第550章 https://czbooks.net/n/s6j126/s6flnkmk?chapterNumber=571
+- 第551章 https://czbooks.net/n/s6j126/s6flgbno?chapterNumber=572
+- 第552章 https://czbooks.net/n/s6j126/s6flgk7k?chapterNumber=573
+- 第553章 https://czbooks.net/n/s6j126/s6flg0a7?chapterNumber=574
+第553章章末「下一章」導覽指向第554章（https://czbooks.net/n/s6j126/s6fl2p2k?chapterNumber=575），已核實入口與章名，未計入本批閱讀。閱讀方式：逐章讀完頁面可見全文，依可見章末導覽前進並核對標題、正文結束標記及下一章連結；研究紀錄只保留來源、進度及通用創作技巧，不保存原著全文、引文或劇情摘要。累計完整核實至第553章（第1–47章、第78–553章），第48–77章仍未核實；下一章從第554章接續。
