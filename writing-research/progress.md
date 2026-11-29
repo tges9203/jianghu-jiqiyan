@@ -643,3 +643,13 @@
 - 第608章 https://czbooks.net/n/s6j126/s6fp6pji?chapterNumber=629
 - 第609章 https://czbooks.net/n/s6j126/s6fp6o8i?chapterNumber=630
 第609章章末「下一章」導覽核對為第610章：https://czbooks.net/n/s6j126/s6fp6871?chapterNumber=631（僅核對入口，不計入本批閱讀）。閱讀方式：逐章閱讀完整可見正文，依頁面可見「下一章」連續前進，核對每章章號、正文完結標記及下一章導覽；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度及通用創作觀察。累計完整核實至第609章（第1–47章、第78–609章），第48–77章仍未核實；下一章從第610章接續。
+
+- 本次續讀（2026-11-29）：承接 GitHub main 最新核實進度，使用使用者確認可讀的 CZBooks 閱讀器 https://czbooks.net/n/s6j126/，沿頁面可見「下一章」導覽，完整閱讀七個連續正文章節第610–616章。逐章讀完整頁可見正文至「(本章完)」，核對標題章號、正文結尾與下一章入口。章節入口：
+- 第610章 https://czbooks.net/n/s6j126/s6fp6871?chapterNumber=631
+- 第611章 https://czbooks.net/n/s6j126/s6fpomam?chapterNumber=632
+- 第612章 https://czbooks.net/n/s6j126/s6fpo01b?chapterNumber=633
+- 第613章 https://czbooks.net/n/s6j126/s6fp33lj?chapterNumber=635
+- 第614章 https://czbooks.net/n/s6j126/s6fp3hg5?chapterNumber=636
+- 第615章 https://czbooks.net/n/s6j126/s6fp3mbn?chapterNumber=637
+- 第616章 https://czbooks.net/n/s6j126/s6fph9g0?chapterNumber=638
+- 導覽備註：第612章的可見「下一章」先進入作者公告頁（https://czbooks.net/n/s6j126/s6fp3bfc?chapterNumber=634），此頁非小說正文章節，不計入七章；依其可見「下一章」再進入第613章。第616章章末「下一章」連結已開啟核對，標題為第617章，入口 https://czbooks.net/n/s6j126/s6fph3im?chapterNumber=639（只核對入口，不計入本批閱讀）。閱讀方式：直接閱讀閱讀器呈現的完整正文，逐章核對章號、章末完成標記及可見章間導覽；不以摘要、摘錄或搜尋片段代替，不繞過存取限制，不保存原著全文、引文或劇情摘要，只記錄實際進度與通用創作觀察。累計完整核實至第616章（第1–47章、第78–616章），第48–77章仍未核實；下一章從第617章接續。
