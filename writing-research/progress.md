@@ -608,3 +608,16 @@
 - 第566章〈本尊亦可當真〉：https://www.oop.tw/areada/a32376912a/a1391531a.html
 
 第566章章末「下一章」導覽已核對為第567章〈這獨食他必須吃〉（https://www.oop.tw/areada/a32376912a/a1391532a.html）；僅核對下一章入口與標題，未將其正文計入本批。閱讀方式：逐章直接閱讀完整可見正文及全部分頁，依閱讀器導覽順序前進並檢查章名、分頁完成狀態及下一章入口；未以目錄或摘要替代正文。累計最新進度維持檔案既有紀錄：已核實至第588章（第1–47章、第78–588章），第48–77章仍未核實；依既有累計紀錄下一章為第589章。
+
+
+
+
+- 本次續讀（2026-11-29）：承接 GitHub main 最新核實進度，使用使用者確認可讀的 CZBooks 閱讀器 https://czbooks.net/n/s6j126/，沿可見章末「下一章」導覽，完整閱讀第589–595章，共7個連續正文章節。逐章讀完全部可見正文至「本章完」，核對章號、正文結尾及下一章入口。章節入口：
+- 第589章 https://czbooks.net/n/s6j126/s6fl08m4?chapterNumber=610
+- 第590章 https://czbooks.net/n/s6j126/s6fl04k8?chapterNumber=611
+- 第591章 https://czbooks.net/n/s6j126/s6flafj1?chapterNumber=612
+- 第592章 https://czbooks.net/n/s6j126/s6flaok5?chapterNumber=613
+- 第593章 https://czbooks.net/n/s6j126/s6flaeod?chapterNumber=614
+- 第594章 https://czbooks.net/n/s6j126/s6fp9oc3?chapterNumber=615
+- 第595章 https://czbooks.net/n/s6j126/s6fp9oc1?chapterNumber=616
+第595章章末「下一章」入口核對為第596章：https://czbooks.net/n/s6j126/s6fpgf4d?chapterNumber=617（只核實導覽與入口，不計入本批）。閱讀方式：逐章閱讀頁面完整可見正文，依可見章末導覽前進，核驗章號、正文完結標記和下一章連結；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度和通用創作觀察。累計完整核實至第595章（第1–47章、第78–595章），第48–77章仍未核實；下一章從第596章接續。
