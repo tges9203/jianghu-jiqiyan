@@ -621,3 +621,14 @@
 - 第594章 https://czbooks.net/n/s6j126/s6fp9oc3?chapterNumber=615
 - 第595章 https://czbooks.net/n/s6j126/s6fp9oc1?chapterNumber=616
 第595章章末「下一章」入口核對為第596章：https://czbooks.net/n/s6j126/s6fpgf4d?chapterNumber=617（只核實導覽與入口，不計入本批）。閱讀方式：逐章閱讀頁面完整可見正文，依可見章末導覽前進，核驗章號、正文完結標記和下一章連結；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度和通用創作觀察。累計完整核實至第595章（第1–47章、第78–595章），第48–77章仍未核實；下一章從第596章接續。
+
+
+- 本次續讀（2026-11-29）：承接 GitHub main 最新核實進度，使用使用者確認可讀的 CZBooks 閱讀器 https://czbooks.net/n/s6j126/，沿頁面可見章末「下一章」導覽，完整閱讀第596–602章，共7個連續正文章節。逐章讀完全部可見正文至「本章完」，核對章號、正文完成標記與章間導覽。章節入口：
+- 第596章 https://czbooks.net/n/s6j126/s6fpgf4d?chapterNumber=617
+- 第597章 https://czbooks.net/n/s6j126/s6fpj7ml?chapterNumber=618
+- 第598章 https://czbooks.net/n/s6j126/s6fpj8j4?chapterNumber=619
+- 第599章 https://czbooks.net/n/s6j126/s6fpfb06?chapterNumber=620
+- 第600章 https://czbooks.net/n/s6j126/s6fpf8d8?chapterNumber=621
+- 第601章 https://czbooks.net/n/s6j126/s6fplnf4?chapterNumber=622
+- 第602章 https://czbooks.net/n/s6j126/s6fpl1pj?chapterNumber=623
+第602章章末「下一章」導覽核對為第603章：https://czbooks.net/n/s6j126/s6fpliog?chapterNumber=624（僅核實入口，不計入本批閱讀）。閱讀方式：逐章閱讀完整可見正文，依頁面可見「下一章」連續前進，核對每章章號、正文完結標記及下一章導覽；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度及通用創作觀察。累計完整核實至第602章（第1–47章、第78–602章），第48–77章仍未核實；下一章從第603章接續。
