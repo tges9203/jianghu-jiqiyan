@@ -582,3 +582,14 @@
 - 第580章 https://czbooks.net/n/s6j126/s6flmh80?chapterNumber=601
 - 第581章 https://czbooks.net/n/s6j126/s6fl8n5n?chapterNumber=602
 第581章章末「下一章」導覽確認為第582章：https://czbooks.net/n/s6j126/s6fl8hdi?chapterNumber=603（僅核對入口，不計入閱讀）。閱讀方式：逐章讀完整可見正文，依章末「下一章」前進並核實章名、正文結束標記與連續性；未以摘要、摘錄或搜尋片段替代，未繞過限制，未保存原著全文、引文或劇情摘要。累計完整核實至第581章（第1–47章、第78–581章），第48–77章仍未核實；下一章從第582章接續。
+
+
+- 本次續讀（2026-11-29）：承接 GitHub main 最新核實進度，依使用者確認可讀的 CZBooks 閱讀器 https://czbooks.net/n/s6j126/，沿頁面可見章末「下一章」導覽，完整閱讀第582–588章，共7個連續正文章節。逐章讀完全部可見正文至「本章完」，核對章號、正文完成標記和章間導覽。章節入口：
+- 第582章 https://czbooks.net/n/s6j126/s6fl8hdi?chapterNumber=603
+- 第583章 https://czbooks.net/n/s6j126/s6fl4l9c?chapterNumber=604
+- 第584章 https://czbooks.net/n/s6j126/s6fl4dih?chapterNumber=605
+- 第585章 https://czbooks.net/n/s6j126/s6flc6d5?chapterNumber=606
+- 第586章 https://czbooks.net/n/s6j126/s6flcida?chapterNumber=607
+- 第587章 https://czbooks.net/n/s6j126/s6fl09om?chapterNumber=608
+- 第588章 https://czbooks.net/n/s6j126/s6fl0fnk?chapterNumber=609
+第588章章末「下一章」入口確認為第589章：https://czbooks.net/n/s6j126/s6fl08m4?chapterNumber=610（僅核實導覽及入口，不計入本批閱讀）。閱讀方式：逐章閱讀頁面完整可見正文，沿可見章末導覽前進並核驗章號、正文結尾和下一章連結；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、進度和通用創作觀察。累計完整核實至第588章（第1–47章、第78–588章），第48–77章仍未核實；下一章從第589章接續。
