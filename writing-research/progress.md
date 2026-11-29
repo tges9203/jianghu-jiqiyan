@@ -159,6 +159,8 @@
 
 - 本次續讀（2026-11-28）：承接 main 已核實至第539章，依使用者指定可讀的小說狂人（CZBooks）閱讀器 https://czbooks.net/n/s6j126/，沿作品目錄與章末可見「下一章」導覽，完整閱讀第540–546章，共7個連續正文章節。每章均核對章號與頁面標題，讀至完整可見正文結尾「(本章完)」，並確認下一章導覽連續。章節入口：第540章 https://czbooks.net/n/s6j126/s6ff4n48?chapterNumber=561；第541章 https://czbooks.net/n/s6j126/s6ff4n44?chapterNumber=562；第542章 https://czbooks.net/n/s6j126/s6ff47pd?chapterNumber=563；第543章 https://czbooks.net/n/s6j126/s6ffcomi?chapterNumber=564；第544章 https://czbooks.net/n/s6j126/s6ffcm34?chapterNumber=565；第545章 https://czbooks.net/n/s6j126/s6ffap2g?chapterNumber=566；第546章 https://czbooks.net/n/s6j126/s6ffaki3?chapterNumber=567。第546章的可見「下一章」連結導向第547章：https://czbooks.net/n/s6j126/s6fl9j96?chapterNumber=568（僅核對接續入口，不計入閱讀）。閱讀方式為逐章讀完全部可見正文並沿站內導覽前進；未以摘要、摘錄或搜尋結果代替，未繞過存取限制，未保存原著全文、引文或劇情摘要，只保留通用創作觀察。累計完整核實至第546章（第1–47章、第78–546章），第48–77章仍未核實；下一章從第547章接續。
 
+- 本次續讀（2026-11-29）：依序完整閱讀第617–623章，共7個連續章節。來源為使用者確認可讀的小說狂人（CZBooks）閱讀器：https://czbooks.net/n/s6j126/；沿頁面可見「下一章」逐章閱讀完整正文，逐一核對章號、每章「本章完」標記及下一章導覽。章節來源：第617章 https://czbooks.net/n/s6j126/s6fph3im?chapterNumber=639；第618章 https://czbooks.net/n/s6j126/s6fphigc?chapterNumber=640；第619章 https://czbooks.net/n/s6j126/s6fpdn50?chapterNumber=641；第620章 https://czbooks.net/n/s6j126/s6fpdbjm?chapterNumber=642；第621章 https://czbooks.net/n/s6j126/s6fpdkk1?chapterNumber=643；第622章 https://czbooks.net/n/s6j126/s6fpd7kk?chapterNumber=644；第623章 https://czbooks.net/n/s6j126/s6fp12an?chapterNumber=645。第623章的可見「下一章」已核對為第624章：https://czbooks.net/n/s6j126/s6fp1pi1?chapterNumber=646。閱讀方式：逐章直接閱讀閱讀器呈現的完整正文至章末，不以摘要、摘錄或搜尋片段替代；未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實至第623章（第1–47章、第78–623章），第48–77章仍未核實；下一章從第624章接續。
+
 ## 累計進度
 
 - 《神域囚徒！》：累計完整閱讀334章（已核實連續範圍：第1–47章、第78–364章；第48–77章尚無已核實紀錄）；最後完整閱讀至第364章，下一章從第365章接續。
