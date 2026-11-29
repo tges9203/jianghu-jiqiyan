@@ -84,7 +84,7 @@
 - 合法閱讀來源：縱橫中文網作品頁標示「官方正版」，作者頁列為「賣報小郎君_閱文_10033」；作品頁：https://www.zongheng.com/detail/1379190 。閱讀使用該頁連結的官方章節閱讀器。
 - 本批實際閱讀：依序完整閱讀第12–22章。第12章來源：https://read.zongheng.com/chapter/1379190/89312353.html；第13章來源：https://read.zongheng.com/chapter/1379190/89312387.html；第14章來源：https://read.zongheng.com/chapter/1379190/89312367.html；第15章來源：https://read.zongheng.com/chapter/1379190/89312996.html；第16章來源：https://read.zongheng.com/chapter/1379190/89312328.html；第17章來源：https://read.zongheng.com/chapter/1379190/89312579.html；第18章來源：https://read.zongheng.com/chapter/1379190/89312445.html；第19章來源：https://read.zongheng.com/chapter/1379190/89312843.html；第20章來源：https://read.zongheng.com/chapter/1379190/89312166.html；第21章來源：https://read.zongheng.com/chapter/1379190/89312888.html；第22章來源：https://read.zongheng.com/chapter/1379190/89312850.html。第13–22章頁面字數為2,598、2,403、2,315、2,163、2,833、2,554、2,310、2,613、2,922、2,415字；均核對完整正文和下一章導覽。
 - 閱讀方式：逐段閱讀官方閱讀器呈現的完整正文，核對章名、字數資訊與下一章導覽；不以摘要代替原文，不繞過付費或存取限制，也未保存原著全文。
-- 進度狀態：截至2026-11-29，完整閱讀第1–47章及第78–574章；第48–77章仍未核實，下一章從第575章接續。全書研讀尚未完成。
+- 進度狀態：截至2026-11-29，完整閱讀第1–47章及第78–581章；第48–77章仍未核實，下一章從第582章接續。全書研讀尚未完成。
 
 - 本次續讀（2026-11-25）：依序完整閱讀第23章，官方來源：https://read.zongheng.com/chapter/1379190/89312436.html；閱讀器頁面顯示2,643字，核對完整正文及第24章下一章導覽。閱讀方式仍為逐段閱讀官方閱讀器，不以摘要替代，不繞過付費或存取限制，未保存原著全文。
 
@@ -572,3 +572,13 @@
 - 第573章 https://czbooks.net/n/s6j126/s6flihe9?chapterNumber=594
 - 第574章 https://czbooks.net/n/s6j126/s6flimio?chapterNumber=595
 第574章章末「下一章」入口確認為第575章：https://czbooks.net/n/s6j126/s6fl7j1a?chapterNumber=596（只核實導覽與入口，不計入閱讀）。閱讀方式：逐章閱讀完整可見正文，沿可見章末導覽前進並核對章號、正文結尾及下一章入口；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要。研究紀錄只保留來源、實際進度和通用創作觀察。累計完整核實至第574章（第1–47章、第78–574章），第48–77章仍未核實；下一章從第575章接續。
+
+- 本次續讀（2026-11-29）：承接 main 最新核實進度，使用者確認可讀的 CZBooks 閱讀器（https://czbooks.net/n/s6j126/），沿可見章末「下一章」導覽完整閱讀第575–581章，共7個連續正文章節。逐章閱讀全部可見正文至「本章完」，核對章號、正文結尾與下一章導覽；第581章之後只核對第582章入口，不計入本批。章節頁：
+- 第575章 https://czbooks.net/n/s6j126/s6fl7j1a?chapterNumber=596
+- 第576章 https://czbooks.net/n/s6j126/s6fl7jkg?chapterNumber=597
+- 第577章 https://czbooks.net/n/s6j126/s6fl7kac?chapterNumber=598
+- 第578章 https://czbooks.net/n/s6j126/s6fl7c1o?chapterNumber=599
+- 第579章 https://czbooks.net/n/s6j126/s6flmno5?chapterNumber=600
+- 第580章 https://czbooks.net/n/s6j126/s6flmh80?chapterNumber=601
+- 第581章 https://czbooks.net/n/s6j126/s6fl8n5n?chapterNumber=602
+第581章章末「下一章」導覽確認為第582章：https://czbooks.net/n/s6j126/s6fl8hdi?chapterNumber=603（僅核對入口，不計入閱讀）。閱讀方式：逐章讀完整可見正文，依章末「下一章」前進並核實章名、正文結束標記與連續性；未以摘要、摘錄或搜尋片段替代，未繞過限制，未保存原著全文、引文或劇情摘要。累計完整核實至第581章（第1–47章、第78–581章），第48–77章仍未核實；下一章從第582章接續。
