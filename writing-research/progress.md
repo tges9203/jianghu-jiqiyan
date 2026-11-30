@@ -779,3 +779,13 @@
 - 第671章〈天賦異稟（求月票）〉：https://ttks.tw/novel/chapters/dafengdagengren/687.html
 - 第672章〈密會〉：https://ttks.tw/novel/chapters/dafengdagengren/688.html
 第672章章末下一章導覽核實為第673章〈蠱神之力〉：https://ttks.tw/novel/chapters/dafengdagengren/689.html（僅核對入口與標題，未讀入本批）。閱讀方式：依章節頁可見導覽逐章閱讀完整可見正文，核對章名、章末標記及下一章連結；未以摘要或搜尋片段替代，未保存原著全文、引文或劇情摘要。累計完整核實至第672章（第1–47章、第78–672章），第48–77章仍未核實；下一章從第673章接續。
+
+- 本次續讀（2026-11-30）：承接 main 中已核實的連續進度第686章，使用使用者確認可讀的天天看小說來源 https://ttks.tw/novel/chapters/dafengdagengren/index.html，沿章節頁可見「下一章」導覽，完整閱讀第687–693章，共7個連續正文章節。逐章讀完全部可見正文至章末標記，核對章號、頁面完成及下一章連結。章節頁面：
+- 第687章：https://ttks.tw/novel/chapters/dafengdagengren/703.html
+- 第688章：https://ttks.tw/novel/chapters/dafengdagengren/704.html
+- 第689章：https://ttks.tw/novel/chapters/dafengdagengren/705.html
+- 第690章：https://ttks.tw/novel/chapters/dafengdagengren/706.html
+- 第691章：https://ttks.tw/novel/chapters/dafengdagengren/707.html
+- 第692章：https://ttks.tw/novel/chapters/dafengdagengren/708.html
+- 第693章：https://ttks.tw/novel/chapters/dafengdagengren/709.html
+第693章章末「下一章」導覽核實為第694章，入口：https://ttks.tw/novel/chapters/dafengdagengren/710.html（僅核實標題與入口，不計入本批）。閱讀方式：直接逐章閱讀完整可見正文，依可見導覽前進，核對章號、正文結尾和章間連續性；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度及通用創作觀察。累計連續完整核實至第693章（第1–47章、第78–693章），第48–77章仍未核實；下一章從第694章接續。
