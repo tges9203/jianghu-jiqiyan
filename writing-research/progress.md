@@ -747,3 +747,13 @@
 - 第664章〈凌不敢忘！〉：https://www.oop.tw/areada/a32376912a/a1890560a.html
 - 第665章〈摔杯為號〉：https://www.oop.tw/areada/a32376912a/a1890562a.html
 第665章章末導覽核實為第666章〈玩死士這一套？〉：https://www.oop.tw/areada/a32376912a/a1890563a.html（僅核對標題與入口，未讀入本批）。閱讀方式：依閱讀器「下一頁」讀完各章所有可見分頁，再依「下一章」順讀；逐章核對章名、分頁銜接及下一章導覽。未以目錄或摘要替代正文，未保存原著全文、引文或劇情摘要。累計完整核實至第665章（第1–47章、第78–665章），第48–77章仍未核實；下一章從第666章接續。
+
+- 本次續讀（2026-11-30）：依 GitHub main 最新進度從第666章接續。依使用者告知，已向站方確認天天看的授權情況；使用天天看小說章節頁（https://ttks.tw/novel/chapters/dafengdagengren/），從目錄第666章入口進入，沿頁面可見「下一章」導覽逐章閱讀第666–672章，共7個連續正文章節。章節頁面：
+- 第666章〈途中〉：https://ttks.tw/novel/chapters/dafengdagengren/682.html
+- 第667章〈許鈴音：大鍋~（6450/10萬）〉：https://ttks.tw/novel/chapters/dafengdagengren/683.html
+- 第668章〈回家〉：https://ttks.tw/novel/chapters/dafengdagengren/684.html
+- 第669章〈力蠱部〉：https://ttks.tw/novel/chapters/dafengdagengren/685.html
+- 第670章〈名不經傳許銀鑼〉：https://ttks.tw/novel/chapters/dafengdagengren/686.html
+- 第671章〈天賦異稟（求月票）〉：https://ttks.tw/novel/chapters/dafengdagengren/687.html
+- 第672章〈密會〉：https://ttks.tw/novel/chapters/dafengdagengren/688.html
+第672章章末下一章導覽核實為第673章〈蠱神之力〉：https://ttks.tw/novel/chapters/dafengdagengren/689.html（僅核對入口與標題，未讀入本批）。閱讀方式：依章節頁可見導覽逐章閱讀完整可見正文，核對章名、章末標記及下一章連結；未以摘要或搜尋片段替代，未保存原著全文、引文或劇情摘要。累計完整核實至第672章（第1–47章、第78–672章），第48–77章仍未核實；下一章從第673章接續。
