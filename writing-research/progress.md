@@ -810,3 +810,14 @@
 - 第671章〈有楊主事頂著，這天塌不下來！〉：https://www.oop.tw/areada/a32376912a/a1890571a.html
 - 第672章〈保底到手〉：https://www.oop.tw/areada/a32376912a/a1890572a.html
 第672章章末「下一章」連結核實為第673章〈有點開掛了吧？〉：https://www.oop.tw/areada/a32376912a/a1890574a.html（僅核對標題與入口，未讀入本批）。閱讀方式：直接閱讀 OOP 閱讀器逐章呈現的全部可見正文分頁，依「下一頁／下一章」導覽前進，核對標題、分頁銜接及章末連結。累計完整核實至第672章（第1–47章、第78–672章），第48–77章仍未核實；下一章從第673章接續。
+
+
+- 本次續讀（2026-12-01）：依 main 中第694–700章的已核實進度，使用使用者確認授權的天天看小說閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），從第701章入口起沿章末可見「下一章」導覽，完整閱讀第701–707章，共7個連續正文章節。逐章讀至完整可見章末標記，核對章號、頁面完成及下一章連續導覽。章節頁面：
+- 第701章：https://ttks.tw/novel/chapters/dafengdagengren/718.html
+- 第702章：https://ttks.tw/novel/chapters/dafengdagengren/719.html
+- 第703章：https://ttks.tw/novel/chapters/dafengdagengren/720.html
+- 第704章：https://ttks.tw/novel/chapters/dafengdagengren/721.html
+- 第705章：https://ttks.tw/novel/chapters/dafengdagengren/722.html
+- 第706章：https://ttks.tw/novel/chapters/dafengdagengren/723.html
+- 第707章：https://ttks.tw/novel/chapters/dafengdagengren/724.html
+第707章章末「下一章」導覽已核實為第708章：https://ttks.tw/novel/chapters/dafengdagengren/725.html（僅核對入口，不計入本批）。閱讀方式：直接逐章閱讀完整可見正文，依頁面導覽前進並核對章號、章末完成標記及章間連續性；未以摘要、摘錄或搜尋片段代替，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度及通用創作技巧。累計連續完整核實至第707章（第1–47章、第78–707章），第48–77章仍未核實；下一章從第708章接續。
