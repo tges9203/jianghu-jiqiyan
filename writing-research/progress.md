@@ -821,3 +821,13 @@
 - 第706章：https://ttks.tw/novel/chapters/dafengdagengren/723.html
 - 第707章：https://ttks.tw/novel/chapters/dafengdagengren/724.html
 第707章章末「下一章」導覽已核實為第708章：https://ttks.tw/novel/chapters/dafengdagengren/725.html（僅核對入口，不計入本批）。閱讀方式：直接逐章閱讀完整可見正文，依頁面導覽前進並核對章號、章末完成標記及章間連續性；未以摘要、摘錄或搜尋片段代替，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度及通用創作技巧。累計連續完整核實至第707章（第1–47章、第78–707章），第48–77章仍未核實；下一章從第708章接續。
+
+- 本次續讀（2026-12-01）：承接 GitHub main 已核實進度第707章，使用使用者確認授權的天天看小說閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），沿章末可見「下一章」導覽連續完整閱讀第708–714章，共7個正文章節。逐章核對章號、完整可見正文結尾（「本章完」）及下一章導覽；章節來源：
+- 第708章：https://ttks.tw/novel/chapters/dafengdagengren/725.html
+- 第709章：https://ttks.tw/novel/chapters/dafengdagengren/726.html
+- 第710章：https://ttks.tw/novel/chapters/dafengdagengren/727.html
+- 第711章：https://ttks.tw/novel/chapters/dafengdagengren/728.html
+- 第712章：https://ttks.tw/novel/chapters/dafengdagengren/729.html
+- 第713章：https://ttks.tw/novel/chapters/dafengdagengren/730.html
+- 第714章：https://ttks.tw/novel/chapters/dafengdagengren/731.html
+第714章章末「下一章」已核實為第715章：https://ttks.tw/novel/chapters/dafengdagengren/732.html（僅核對入口與導覽，不計入本批）。閱讀方式：直接逐章閱讀完整可見正文，依頁面可見「下一章」導覽前進，核對章號、正文完成標記及章間連續性；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度及通用創作技巧。累計連續完整核實至第714章（第1–47章、第78–714章），第48–77章仍未核實；下一章從第715章接續。
