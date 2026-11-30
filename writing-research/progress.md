@@ -172,6 +172,17 @@
 - 第679章〈結盟〉：https://ttks.tw/novel/chapters/dafengdagengren/695.html
 第679章章末「下一章」導覽已核實為第680章〈談判的技巧〉：https://ttks.tw/novel/chapters/dafengdagengren/696.html（僅核對標題與入口，不計入本批已讀）。閱讀方式：直接逐章閱讀閱讀器完整可見正文，依可見「下一章」順讀，核對每章標題、正文完結標記及下一章導覽；未以摘要、摘錄或搜尋片段替代正文，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度和通用創作觀察。累計完整核實至第679章（第1–47章、第78–679章），第48–77章仍未核實；下一章從第680章接續。
 
+
+- 本次續讀（2026-11-30）：承接 GitHub main 最新核實進度第679章，使用使用者確認可讀的天天看小說來源 https://ttks.tw/novel/chapters/dafengdagengren/index.html，從第680章起依頁面可見「下一章」導覽，完整閱讀第680–686章，共7個連續正文章節。逐章讀完完整可見正文至「(本章完)」，核對章號、頁面完成標記及章末下一章連結。章節頁面：
+- 第680章〈談判的技巧〉：https://ttks.tw/novel/chapters/dafengdagengren/696.html
+- 第681章〈不當人子的風格〉：https://ttks.tw/novel/chapters/dafengdagengren/697.html
+- 第682章〈另一個計劃〉：https://ttks.tw/novel/chapters/dafengdagengren/698.html
+- 第683章〈海外靈獸〉：https://ttks.tw/novel/chapters/dafengdagengren/699.html
+- 第684章〈最初的依仗〉：https://ttks.tw/novel/chapters/dafengdagengren/700.html
+- 第685章〈蠱神與白帝的對話〉：https://ttks.tw/novel/chapters/dafengdagengren/701.html
+- 第686章〈平息業火需要儀式感〉：https://ttks.tw/novel/chapters/dafengdagengren/702.html
+第686章章末「下一章」導覽已核實為第687章〈給青州的驚喜〉：https://ttks.tw/novel/chapters/dafengdagengren/703.html（只核實標題與入口，不計入本批已讀）。閱讀方式：直接逐章閱讀閱讀器呈現的完整可見正文，沿可見「下一章」連續前進；逐章核對標題、章末完成標記和下一章連結。未以摘要、摘錄或搜尋片段代替正文，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄實際進度、來源及通用創作觀察。累計完整核實至第686章（第1–47章、第78–686章），第48–77章仍未核實；下一章從第687章接續。
+
 ## 累計進度
 
 - 《神域囚徒！》：累計完整閱讀334章（已核實連續範圍：第1–47章、第78–364章；第48–77章尚無已核實紀錄）；最後完整閱讀至第364章，下一章從第365章接續。
