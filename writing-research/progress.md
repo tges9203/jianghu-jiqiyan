@@ -856,3 +856,13 @@
 - 追加閱讀進度（2026-12-01）：接續完整閱讀第729–735章，共7個連續章節，來源為使用者確認的授權閱讀平台 TTKS，從目錄 https://ttks.tw/novel/chapters/dafengdagengren/index.html 依章末可見「下一章」逐章閱讀。章節網址：第729章 https://ttks.tw/novel/chapters/dafengdagengren/747.html；第730章 https://ttks.tw/novel/chapters/dafengdagengren/748.html；第731章 https://ttks.tw/novel/chapters/dafengdagengren/749.html；第732章 https://ttks.tw/novel/chapters/dafengdagengren/750.html；第733章 https://ttks.tw/novel/chapters/dafengdagengren/751.html；第734章 https://ttks.tw/novel/chapters/dafengdagengren/752.html；第735章 https://ttks.tw/novel/chapters/dafengdagengren/753.html。逐章讀取完整可見正文至章末「(本章完)」，核對章號、完整頁面結尾及連續的下一章導覽；第735章導向第736章：https://ttks.tw/novel/chapters/dafengdagengren/754.html（僅核對入口與導覽，未計入本批）。未以摘要、摘錄或搜尋片段替代正文，未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實至第735章（第1–47章、第78–735章），第48–77章仍未核實；下一章從第736章接續。
 
 - 追加閱讀進度（2026-12-01）：接續完整閱讀第736–742章，共7個連續章節，來源為使用者確認的授權閱讀平台 TTKS；從第735章章末可見的第736章連結進入，之後逐章跟隨章末「下一章」導覽。章節網址：第736章 https://ttks.tw/novel/chapters/dafengdagengren/754.html；第737章 https://ttks.tw/novel/chapters/dafengdagengren/755.html；第738章 https://ttks.tw/novel/chapters/dafengdagengren/756.html；第739章 https://ttks.tw/novel/chapters/dafengdagengren/757.html；第740章 https://ttks.tw/novel/chapters/dafengdagengren/758.html；第741章 https://ttks.tw/novel/chapters/dafengdagengren/759.html；第742章 https://ttks.tw/novel/chapters/dafengdagengren/760.html。逐章閱讀完整可見正文至「(本章完)」，核對章號、頁面結尾及連續下一章導覽；第742章導向第743章：https://ttks.tw/novel/chapters/dafengdagengren/761.html（僅核對入口與導覽，不計入本批）。未以摘要、摘錄或搜尋片段代替正文，未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實至第742章（第1–47章、第78–742章），第48–77章仍未核實；下一章從第743章接續。
+
+- 本次續讀（2026-12-01）：承接 GitHub main 已核實進度第742章，使用使用者確認授權的 TTKS 閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），從第742章章末可見的第743章連結開始，沿每章可見「下一章」導覽完整閱讀第743–749章，共7個連續正文章節。逐章核對章號、完整可見正文至「(本章完)」及連續下一章導覽。章節網址：
+- 第743章：https://ttks.tw/novel/chapters/dafengdagengren/761.html
+- 第744章：https://ttks.tw/novel/chapters/dafengdagengren/762.html
+- 第745章：https://ttks.tw/novel/chapters/dafengdagengren/763.html
+- 第746章：https://ttks.tw/novel/chapters/dafengdagengren/764.html
+- 第747章：https://ttks.tw/novel/chapters/dafengdagengren/765.html
+- 第748章：https://ttks.tw/novel/chapters/dafengdagengren/766.html
+- 第749章：https://ttks.tw/novel/chapters/dafengdagengren/767.html
+第749章章末「下一章」已核實為第750章：https://ttks.tw/novel/chapters/dafengdagengren/768.html（僅核對入口與導覽，不計入本批）。閱讀方式：直接逐章閱讀完整可見正文，依頁面「下一章」導覽前進，核對章號、完整頁面結尾標記與章間連續性；未以摘要、摘錄或搜尋片段替代正文，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度及通用創作技巧。累計完整核實至第749章（第1–47章、第78–749章），第48–77章仍未核實；下一章從第750章接續。
