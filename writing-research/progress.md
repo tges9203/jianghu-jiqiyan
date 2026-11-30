@@ -161,6 +161,17 @@
 
 - 本次續讀（2026-11-29）：依序完整閱讀第617–623章，共7個連續章節。來源為使用者確認可讀的小說狂人（CZBooks）閱讀器：https://czbooks.net/n/s6j126/；沿頁面可見「下一章」逐章閱讀完整正文，逐一核對章號、每章「本章完」標記及下一章導覽。章節來源：第617章 https://czbooks.net/n/s6j126/s6fph3im?chapterNumber=639；第618章 https://czbooks.net/n/s6j126/s6fphigc?chapterNumber=640；第619章 https://czbooks.net/n/s6j126/s6fpdn50?chapterNumber=641；第620章 https://czbooks.net/n/s6j126/s6fpdbjm?chapterNumber=642；第621章 https://czbooks.net/n/s6j126/s6fpdkk1?chapterNumber=643；第622章 https://czbooks.net/n/s6j126/s6fpd7kk?chapterNumber=644；第623章 https://czbooks.net/n/s6j126/s6fp12an?chapterNumber=645。第623章的可見「下一章」已核對為第624章：https://czbooks.net/n/s6j126/s6fp1pi1?chapterNumber=646。閱讀方式：逐章直接閱讀閱讀器呈現的完整正文至章末，不以摘要、摘錄或搜尋片段替代；未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實至第623章（第1–47章、第78–623章），第48–77章仍未核實；下一章從第624章接續。
 
+
+- 本次續讀（2026-11-30）：依 GitHub main 最新核實進度，使用使用者指定且確認可讀的天天看小說來源 https://ttks.tw/novel/chapters/dafengdagengren/index.html，從第673章起沿頁面可見「下一章」導覽，完整閱讀第673–679章，共7個連續正文章節。逐章讀完整個可見正文至「(本章完)」，核對章號、頁面結尾及下一章連結。章節頁面：
+- 第673章〈蠱神之力〉：https://ttks.tw/novel/chapters/dafengdagengren/689.html
+- 第674章〈餵養七絕蠱〉：https://ttks.tw/novel/chapters/dafengdagengren/690.html
+- 第675章〈應對之策〉：https://ttks.tw/novel/chapters/dafengdagengren/691.html
+- 第676章〈一打五〉：https://ttks.tw/novel/chapters/dafengdagengren/692.html
+- 第677章〈力蠱〉：https://ttks.tw/novel/chapters/dafengdagengren/693.html
+- 第678章〈收官（二合一）〉：https://ttks.tw/novel/chapters/dafengdagengren/694.html
+- 第679章〈結盟〉：https://ttks.tw/novel/chapters/dafengdagengren/695.html
+第679章章末「下一章」導覽已核實為第680章〈談判的技巧〉：https://ttks.tw/novel/chapters/dafengdagengren/696.html（僅核對標題與入口，不計入本批已讀）。閱讀方式：直接逐章閱讀閱讀器完整可見正文，依可見「下一章」順讀，核對每章標題、正文完結標記及下一章導覽；未以摘要、摘錄或搜尋片段替代正文，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度和通用創作觀察。累計完整核實至第679章（第1–47章、第78–679章），第48–77章仍未核實；下一章從第680章接續。
+
 ## 累計進度
 
 - 《神域囚徒！》：累計完整閱讀334章（已核實連續範圍：第1–47章、第78–364章；第48–77章尚無已核實紀錄）；最後完整閱讀至第364章，下一章從第365章接續。
