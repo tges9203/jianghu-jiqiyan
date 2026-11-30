@@ -800,3 +800,13 @@
 - 第699章：https://ttks.tw/novel/chapters/dafengdagengren/716.html
 - 第700章：https://ttks.tw/novel/chapters/dafengdagengren/717.html
 導覽備註：第696章後的可見下一頁是作者公告（https://ttks.tw/novel/chapters/dafengdagengren/713.html），非正文章節；依其可見「下一章」導覽接續第697章，公告不計入七章。第700章章末「下一章」核實為第701章：https://ttks.tw/novel/chapters/dafengdagengren/718.html（只核對標題與入口，不計入閱讀）。閱讀方式：直接逐章閱讀完整可見正文，沿頁面章節導覽前進，核對章號、正文結尾及章間連續性；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度和通用創作觀察。累計連續完整核實至第700章（第1–47章、第78–700章），第48–77章仍未核實；下一章從第701章接續。
+
+- 本次續讀（2026-12-01）：承接 GitHub main 已核實進度第665章，使用使用者確認授權的 OOP 閱讀器（https://www.oop.tw/abooka/a32376912a/），沿閱讀器「下一頁」讀完每章全部可見分頁，並依章末「下一章」連續閱讀第666–672章，共7個正文章節。逐章核對標題、入口、全部可見分頁及下一章導覽；未以目錄或摘要代替正文，未保存原著全文、引文或劇情摘要。章節入口：
+- 第666章〈玩死士這一套？〉：https://www.oop.tw/areada/a32376912a/a1890563a.html
+- 第667章〈深淵使者〉：https://www.oop.tw/areada/a32376912a/a1890565a.html
+- 第668章〈鬼王蜂〉：https://www.oop.tw/areada/a32376912a/a1890566a.html
+- 第669章〈本官不擅近戰〉：https://www.oop.tw/areada/a32376912a/a1890568a.html
+- 第670章〈鑽石寶箱有些兇猛〉：https://www.oop.tw/areada/a32376912a/a1890569a.html
+- 第671章〈有楊主事頂著，這天塌不下來！〉：https://www.oop.tw/areada/a32376912a/a1890571a.html
+- 第672章〈保底到手〉：https://www.oop.tw/areada/a32376912a/a1890572a.html
+第672章章末「下一章」連結核實為第673章〈有點開掛了吧？〉：https://www.oop.tw/areada/a32376912a/a1890574a.html（僅核對標題與入口，未讀入本批）。閱讀方式：直接閱讀 OOP 閱讀器逐章呈現的全部可見正文分頁，依「下一頁／下一章」導覽前進，核對標題、分頁銜接及章末連結。累計完整核實至第672章（第1–47章、第78–672章），第48–77章仍未核實；下一章從第673章接續。
