@@ -35,6 +35,17 @@
 - 第53章：https://ttks.tw/novel/chapters/dafengdagengren/53.html
 - 第54章：https://ttks.tw/novel/chapters/dafengdagengren/54.html
 第54章章末可見導覽指向第55章：https://ttks.tw/novel/chapters/dafengdagengren/55.html（僅核對接續，未計入本批）。閱讀方式：逐頁直接閱讀完整可見正文，按頁面章末導覽前進，核對章號、章末標記及下一章連結；未以摘要、摘錄或搜尋片段代替，未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實範圍更新為第1–54章及第78–916章；第55–77章仍未核實，下一待讀章為第55章。
+
+
+- 本次續讀（2026-12-02）：承接 GitHub main 已核實第54章，使用使用者確認可讀的 TTKS 閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），依章末可見導覽完整閱讀第55–61章，共7個連續正文章節。逐章確認章號、正文完整可見並讀至「(本章完)」，核對章末下一章連結。章節網址：
+- 第55章：https://ttks.tw/novel/chapters/dafengdagengren/55.html
+- 第56章：https://ttks.tw/novel/chapters/dafengdagengren/56.html
+- 第57章：https://ttks.tw/novel/chapters/dafengdagengren/57.html
+- 第58章：https://ttks.tw/novel/chapters/dafengdagengren/58.html
+- 第59章：https://ttks.tw/novel/chapters/dafengdagengren/59.html
+- 第60章：https://ttks.tw/novel/chapters/dafengdagengren/60.html
+- 第61章：https://ttks.tw/novel/chapters/dafengdagengren/61.html
+第61章章末「下一章」導覽指向第62章：https://ttks.tw/novel/chapters/dafengdagengren/62.html（僅核對接續，未計入本批）。閱讀方式：逐頁直接閱讀 TTKS 完整可見正文，依頁面可見章末連結連續前進並核對章號、結尾與續章；未用摘要、摘錄或搜尋片段代替，未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實範圍更新為第1–61章及第78–916章；第62–77章仍未核實，下一待讀章為第62章。
 ## 《神域囚徒！》（作者：道不易）
 
 - 平台別名：使用者確認蕃茄平台所列《这个游戏不对劲，我挖矿成神！》與《神域囚徒！》為同一作品的不同平台名稱。
