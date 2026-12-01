@@ -2,6 +2,16 @@
 
 2026-11-25：初始化時未核實完整研讀進度；以下依實際可讀正文更新，保留先前來源紀錄。
 
+
+- 本次續讀（2026-12-02）：承接 GitHub main 最新核實進度第904章，使用使用者確認可讀的天天看小說（TTKS）閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），沿頁面可見章末「下一章」導覽完整閱讀第905–911章，共7個連續正文章節。逐章確認章號、正文完整可見並以「(本章完)」結尾，並核對章末下一章連結。章節網址：
+- 第905章：https://ttks.tw/novel/chapters/dafengdagengren/924.html
+- 第906章：https://ttks.tw/novel/chapters/dafengdagengren/925.html
+- 第907章：https://ttks.tw/novel/chapters/dafengdagengren/926.html
+- 第908章：https://ttks.tw/novel/chapters/dafengdagengren/927.html
+- 第909章：https://ttks.tw/novel/chapters/dafengdagengren/928.html
+- 第910章：https://ttks.tw/novel/chapters/dafengdagengren/929.html
+- 第911章：https://ttks.tw/novel/chapters/dafengdagengren/930.html
+第911章章末「下一章」連結已核實指向第912章：https://ttks.tw/novel/chapters/dafengdagengren/931.html（僅確認接續導覽，未計入本批）。閱讀方式：直接逐章閱讀 TTKS 頁面完整可見正文，沿站內章末「下一章」連續前進，核對章號、正文結尾及續章連結；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實至第911章（第1–47章、第78–911章），第48–77章仍未核實；下一章從第912章接續。
 ## 《神域囚徒！》（作者：道不易）
 
 - 平台別名：使用者確認蕃茄平台所列《这个游戏不对劲，我挖矿成神！》與《神域囚徒！》為同一作品的不同平台名稱。
