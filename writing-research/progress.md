@@ -959,3 +959,14 @@
 - 第804章：https://ttks.tw/novel/chapters/dafengdagengren/823.html
 - 第805章：https://ttks.tw/novel/chapters/dafengdagengren/824.html
 第805章章末「下一章」已核實為第806章：https://ttks.tw/novel/chapters/dafengdagengren/825.html（僅核對接續入口，不計入本批）。閱讀方式：直接逐章閱讀完整可見正文並依站內導覽連續前進，核對章號、章末完成標記與下一章連結；未以摘要、摘錄或搜尋片段代替，未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實至第805章（第1–47章、第78–805章），第48–77章仍未核實；下一章從第806章接續。
+
+
+- 本次續讀（2026-12-01）：承接 GitHub main 最新核實進度第805章，使用使用者確認可讀的 TTKS 閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），依站內可見章末「下一章」導覽完整閱讀第806–812章，共7個連續正文章節。逐章核對章號、完整可見正文結尾「(本章完)」及下一章連續導覽。章節網址：
+- 第806章：https://ttks.tw/novel/chapters/dafengdagengren/825.html
+- 第807章：https://ttks.tw/novel/chapters/dafengdagengren/826.html
+- 第808章：https://ttks.tw/novel/chapters/dafengdagengren/827.html
+- 第809章：https://ttks.tw/novel/chapters/dafengdagengren/828.html
+- 第810章：https://ttks.tw/novel/chapters/dafengdagengren/829.html
+- 第811章：https://ttks.tw/novel/chapters/dafengdagengren/830.html
+- 第812章：https://ttks.tw/novel/chapters/dafengdagengren/831.html
+第812章章末可見「下一章」導覽已核實為第813章：https://ttks.tw/novel/chapters/dafengdagengren/832.html（僅核對接續入口，不計入本批）。閱讀方式：直接逐章閱讀完整可見正文，依站內可見導覽連續前進，核對章號、章末完成標記及下一章連結；未以摘要、摘錄或搜尋片段代替正文，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度與通用創作技巧。累計完整核實至第812章（第1–47章、第78–812章），第48–77章仍未核實；下一章從第813章接續。
