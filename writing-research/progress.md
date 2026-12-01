@@ -992,3 +992,14 @@
 - 第825章：https://ttks.tw/novel/chapters/dafengdagengren/844.html
 - 第826章：https://ttks.tw/novel/chapters/dafengdagengren/845.html
 第826章章末可見「下一章」已核實為第827章：https://ttks.tw/novel/chapters/dafengdagengren/846.html（僅核對接續入口，不計入本批）。閱讀方式：直接逐章閱讀 TTKS 頁面完整可見正文，依站內可見導覽前進並核對章號、章末完成標記及下一章連結；未以摘要、摘錄或搜尋片段代替，未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實至第826章（第1–47章、第78–826章），第48–77章仍未核實；下一章從第827章接續。
+
+
+- 本次續讀（2026-12-01）：承接 GitHub main 最新核實進度第826章，使用使用者確認可讀的天天看小說（TTKS）閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），沿頁面可見「下一章」導覽完整閱讀第827–833章，共7個連續正文章節。逐章核對章號、完整可見正文及章末「(本章完)」標記。章節網址：
+- 第827章：https://ttks.tw/novel/chapters/dafengdagengren/846.html
+- 第828章：https://ttks.tw/novel/chapters/dafengdagengren/847.html
+- 第829章：https://ttks.tw/novel/chapters/dafengdagengren/848.html
+- 第830章：https://ttks.tw/novel/chapters/dafengdagengren/849.html
+- 第831章：https://ttks.tw/novel/chapters/dafengdagengren/850.html
+- 第832章：https://ttks.tw/novel/chapters/dafengdagengren/851.html
+- 第833章：https://ttks.tw/novel/chapters/dafengdagengren/852.html
+第833章章末可見「下一章」已核實為第834章：https://ttks.tw/novel/chapters/dafengdagengren/853.html（僅核對接續入口，不計入本批）。閱讀方式：直接逐章閱讀 TTKS 頁面完整可見正文，依站內可見導覽連續前進，核對章號、章末完成標記及下一章連結；未以摘要、摘錄或搜尋片段代替，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度與通用創作技巧。累計完整核實至第833章（第1–47章、第78–833章），第48–77章仍未核實；下一章從第834章接續。
