@@ -917,3 +917,14 @@
 - 第678章〈四品雷符〉：https://www.oop.tw/areada/a32376912a/a1904813a.html
 - 第679章〈碧血金蟾〉：https://www.oop.tw/areada/a32376912a/a1904814a.html
 第679章章末「下一章」連結核實為第680章〈轟我！〉：https://www.oop.tw/areada/a32376912a/a1910689a.html（僅核對標題與入口，未讀入本批）。閱讀方式：直接閱讀 OOP 閱讀器逐章呈現的全部可見正文分頁，依「下一頁／下一章」導覽前進，核對標題、分頁銜接及章末連結。累計完整核實至第679章（第1–47章、第78–679章），第48–77章仍未核實；下一章從第680章接續。
+
+
+- 本次續讀（2026-12-01）：承接 GitHub main 最新核實進度第777章，使用使用者確認可讀的 TTKS 閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），依章末可見「下一章」導覽完整閱讀第778–784章，共7個連續正文章節。逐章核對章號、完整可見正文結尾及下一章連續導覽。章節網址：
+- 第778章：https://ttks.tw/novel/chapters/dafengdagengren/796.html
+- 第779章：https://ttks.tw/novel/chapters/dafengdagengren/797.html
+- 第780章：https://ttks.tw/novel/chapters/dafengdagengren/798.html
+- 第781章：https://ttks.tw/novel/chapters/dafengdagengren/799.html
+- 第782章：https://ttks.tw/novel/chapters/dafengdagengren/800.html
+- 第783章：https://ttks.tw/novel/chapters/dafengdagengren/801.html
+- 第784章：https://ttks.tw/novel/chapters/dafengdagengren/802.html
+第784章章末「下一章」已核實為第785章：https://ttks.tw/novel/chapters/dafengdagengren/803.html（僅核對接續入口，不計入本批）。閱讀方式：直接逐章閱讀完整可見正文，依頁面導覽連續前進，核對章號、頁面結尾及下一章連結；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度與通用創作技巧。累計完整核實至第784章（第1–47章、第78–784章），第48–77章仍未核實；下一章從第785章接續。
