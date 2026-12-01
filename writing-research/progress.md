@@ -886,3 +886,13 @@
 - 第762章：https://ttks.tw/novel/chapters/dafengdagengren/780.html
 - 第763章：https://ttks.tw/novel/chapters/dafengdagengren/781.html
 第763章章末可見「下一章」導覽已核實為第764章：https://ttks.tw/novel/chapters/dafengdagengren/782.html（僅核對接續入口，不計入本批）。閱讀方式：直接逐章閱讀完整可見正文，依頁面導覽連續前進，核對章號、章末完成標記及下一章連結；未以摘要、摘錄或搜尋片段代替正文，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度與通用創作技巧。累計完整核實至第763章（第1–47章、第78–763章），第48–77章仍未核實；下一章從第764章接續。
+
+- 本次續讀（2026-12-01）：承接 GitHub main 最新核實進度第763章，使用使用者確認可讀的 TTKS 閱讀器 https://ttks.tw/novel/chapters/dafengdagengren/index.html，依章末可見「下一章」導覽完整閱讀第764–770章，共7個連續正文章節。逐章核對章號、完整可見正文至「(本章完)」及連續下一章導覽。章節網址：
+- 第764章：https://ttks.tw/novel/chapters/dafengdagengren/782.html
+- 第765章：https://ttks.tw/novel/chapters/dafengdagengren/783.html
+- 第766章：https://ttks.tw/novel/chapters/dafengdagengren/784.html
+- 第767章：https://ttks.tw/novel/chapters/dafengdagengren/785.html
+- 第768章：https://ttks.tw/novel/chapters/dafengdagengren/786.html
+- 第769章：https://ttks.tw/novel/chapters/dafengdagengren/787.html
+- 第770章：https://ttks.tw/novel/chapters/dafengdagengren/788.html
+第770章章末「下一章」已核實為第771章：https://ttks.tw/novel/chapters/dafengdagengren/789.html（僅核對入口與導覽，不計入本批）。閱讀方式：直接逐章閱讀完整可見正文，依頁面導覽連續前進，核對章號、章末完成標記及下一章連結；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度及通用創作技巧。累計完整核實至第770章（第1–47章、第78–770章），第48–77章仍未核實；下一章從第771章接續。
