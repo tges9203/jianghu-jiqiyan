@@ -939,3 +939,13 @@
 - 第790章：https://ttks.tw/novel/chapters/dafengdagengren/808.html
 - 第791章：https://ttks.tw/novel/chapters/dafengdagengren/809.html
 第791章章末「下一章」已核實為第792章：https://ttks.tw/novel/chapters/dafengdagengren/810.html（僅核對接續入口，不計入本批）。閱讀方式：直接逐章閱讀完整可見正文，依頁面導覽連續前進，核對章號、頁面結尾及下一章連結；未以摘要、摘錄或搜尋片段替代正文，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄來源、實際進度及通用創作技巧。累計完整核實至第791章（第1–47章、第78–791章），第48–77章仍未核實；下一章從第792章接續。
+
+- 本次續讀（2026-12-01）：承接 GitHub main 最新核實進度第791章，使用使用者確認可讀的 TTKS 閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），依頁面可見章末導覽完整閱讀第792–798章，共7個連續正文章節。逐章讀完全部可見正文至章末，核對章號、結尾標記與下一章導覽。章節網址：
+- 第792章：https://ttks.tw/novel/chapters/dafengdagengren/810.html
+- 第793章：https://ttks.tw/novel/chapters/dafengdagengren/811.html
+- 第794章：https://ttks.tw/novel/chapters/dafengdagengren/812.html
+- 第795章：https://ttks.tw/novel/chapters/dafengdagengren/814.html
+- 第796章：https://ttks.tw/novel/chapters/dafengdagengren/815.html
+- 第797章：https://ttks.tw/novel/chapters/dafengdagengren/816.html
+- 第798章：https://ttks.tw/novel/chapters/dafengdagengren/817.html
+第794章章末可見的是非編號卷尾附記（https://ttks.tw/novel/chapters/dafengdagengren/813.html）；依其可見導覽接續第795章（https://ttks.tw/novel/chapters/dafengdagengren/814.html），附記不計入七個正文章節。第798章章末「下一章」已核實為第799章：https://ttks.tw/novel/chapters/dafengdagengren/818.html（僅核對接續入口，不計入本批）。閱讀方式：直接閱讀完整可見正文並依站內導覽逐章前進，核對章號、章末及續章連結；未以摘要、摘錄或搜尋片段代替，未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實至第798章（第1–47章、第78–798章），第48–77章仍未核實；下一章從第799章接續。
