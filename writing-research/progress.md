@@ -12,6 +12,18 @@
 - 第910章：https://ttks.tw/novel/chapters/dafengdagengren/929.html
 - 第911章：https://ttks.tw/novel/chapters/dafengdagengren/930.html
 第911章章末「下一章」連結已核實指向第912章：https://ttks.tw/novel/chapters/dafengdagengren/931.html（僅確認接續導覽，未計入本批）。閱讀方式：直接逐章閱讀 TTKS 頁面完整可見正文，沿站內章末「下一章」連續前進，核對章號、正文結尾及續章連結；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實至第911章（第1–47章、第78–911章），第48–77章仍未核實；下一章從第912章接續。
+
+
+- 本次續讀（2026-12-02）：承接前次完整核實至第911章，使用使用者確認可讀的 TTKS 閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），依頁面章末導覽完成七個連續故事篇目：第912–916章及目錄後續兩篇番外。逐頁讀完可見正文並核對章名、頁尾與下一篇連結；其中第915章的可見下一篇為《完本感言》，該頁亦完整讀至結尾並確認再下一篇為第916章。章節／篇目網址：
+- 第912章：https://ttks.tw/novel/chapters/dafengdagengren/931.html
+- 第913章：https://ttks.tw/novel/chapters/dafengdagengren/932.html
+- 第914章：https://ttks.tw/novel/chapters/dafengdagengren/933.html
+- 第915章：https://ttks.tw/novel/chapters/dafengdagengren/934.html
+- 完本感言（導覽頁，非計入七篇）：https://ttks.tw/novel/chapters/dafengdagengren/935.html
+- 第916章〈番外一：劫後〉：https://ttks.tw/novel/chapters/dafengdagengren/936.html
+- 〈番外二：一統天下〉：https://ttks.tw/novel/chapters/dafengdagengren/937.html
+- 〈番外三 慶功宴〉：https://ttks.tw/novel/chapters/dafengdagengren/938.html
+第938頁完整讀至頁尾；其「下一篇」指向推廣／數字藏品頁（https://ttks.tw/novel/chapters/dafengdagengren/939.html），不是本書章節；TTKS 目錄狀態為「全本」，目前沒有更後續的小說章節可接讀。未以摘要、摘錄或搜尋片段替代，未繞過限制，未保存原著全文、引文或劇情摘要。累計完整核實的編號章節為第1–47章及第78–916章；第48–77章仍未核實，故下一個待補讀章節為第48章，並非第919章或其他尚未見到的章號。
 ## 《神域囚徒！》（作者：道不易）
 
 - 平台別名：使用者確認蕃茄平台所列《这个游戏不对劲，我挖矿成神！》與《神域囚徒！》為同一作品的不同平台名稱。
