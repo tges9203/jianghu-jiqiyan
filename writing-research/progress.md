@@ -1055,3 +1055,14 @@
 - 第867章：https://ttks.tw/novel/chapters/dafengdagengren/886.html
 - 第868章：https://ttks.tw/novel/chapters/dafengdagengren/887.html
 第868章章末可見「下一章」已核實為第869章：https://ttks.tw/novel/chapters/dafengdagengren/888.html（僅核對接續入口，不計入本批）。閱讀方式：直接逐章閱讀 TTKS 頁面完整可見正文，依站內章末「下一章」導覽前進，核對章號、正文結尾標記及續章連結；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要，只記錄實際進度與通用創作技巧。累計完整核實至第868章（第1–47章、第78–868章），第48–77章仍未核實；下一章從第869章接續。
+
+- 本次續讀（2026-12-01）：承接 GitHub main 最新核實進度第868章，使用使用者確認可讀的天天看小說（TTKS）閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），依頁面可見章末「下一章」導覽完整閱讀第869–876章，共8個連續正文章節；實際多讀1章，故本次並非原定7章批次。逐章核對章號、完整可見正文結尾「(本章完)」及下一章導覽。章節網址：
+- 第869章：https://ttks.tw/novel/chapters/dafengdagengren/888.html
+- 第870章：https://ttks.tw/novel/chapters/dafengdagengren/889.html
+- 第871章：https://ttks.tw/novel/chapters/dafengdagengren/890.html
+- 第872章：https://ttks.tw/novel/chapters/dafengdagengren/891.html
+- 第873章：https://ttks.tw/novel/chapters/dafengdagengren/892.html
+- 第874章：https://ttks.tw/novel/chapters/dafengdagengren/893.html
+- 第875章：https://ttks.tw/novel/chapters/dafengdagengren/894.html
+- 第876章：https://ttks.tw/novel/chapters/dafengdagengren/895.html
+第876章章末可見「下一章」已核實為第877章：https://ttks.tw/novel/chapters/dafengdagengren/896.html（核對接續入口）。閱讀方式：直接逐章閱讀 TTKS 頁面完整可見正文，沿站內可見「下一章」導覽連續前進，核對章號、章末完成標記及續章連結；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實至第876章（第1–47章、第78–876章），第48–77章仍未核實；下一章從第877章接續。
