@@ -2,6 +2,17 @@
 
 2026-11-25：初始化時未核實完整研讀進度；以下依實際可讀正文更新，保留先前來源紀錄。
 
+- 本次續讀（2026-12-02）：承接 GitHub main 最新核實進度第61章，使用使用者確認可讀的天天看小說（TTKS）閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），依頁面可見章末導覽完整閱讀第62–68章，共7個連續正文章節。逐章核對章號、完整可見正文及「(本章完)」頁尾；第68章可見下一章連結指向第69章。章節網址：
+- 第62章：https://ttks.tw/novel/chapters/dafengdagengren/62.html
+- 第63章：https://ttks.tw/novel/chapters/dafengdagengren/63.html
+- 第64章：https://ttks.tw/novel/chapters/dafengdagengren/64.html
+- 第65章：https://ttks.tw/novel/chapters/dafengdagengren/65.html
+- 第66章：https://ttks.tw/novel/chapters/dafengdagengren/66.html
+- 第67章：https://ttks.tw/novel/chapters/dafengdagengren/67.html
+- 第68章：https://ttks.tw/novel/chapters/dafengdagengren/68.html
+第68章章末「下一章」連結已核實指向第69章：https://ttks.tw/novel/chapters/dafengdagengren/69.html（僅確認接續導覽，未計入本批）。閱讀方式：逐頁直接閱讀 TTKS 完整可見正文，循可見章末連結所指向的下一章前進，核對章號、正文結尾及續章連結；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實範圍更新為第1–68章及第78–916章；第69–77章仍未核實，下一待讀章為第69章。
+
+
 
 - 本次續讀（2026-12-02）：承接 GitHub main 最新核實進度第904章，使用使用者確認可讀的天天看小說（TTKS）閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），沿頁面可見章末「下一章」導覽完整閱讀第905–911章，共7個連續正文章節。逐章確認章號、正文完整可見並以「(本章完)」結尾，並核對章末下一章連結。章節網址：
 - 第905章：https://ttks.tw/novel/chapters/dafengdagengren/924.html
