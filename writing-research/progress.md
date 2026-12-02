@@ -1,5 +1,15 @@
 # 研讀進度
 
+- 本次續讀（2026-12-02）：承接 GitHub main 最新研讀紀錄的下一章第76章，使用使用者確認可讀的天天看小說（TTKS）閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），依可見章末「下一章」連續完整閱讀第76–82章，共7章。逐章核對標題章號、完整可見正文、頁尾「(本章完)」及下一章導覽。章節網址：
+- 第76章：https://ttks.tw/novel/chapters/dafengdagengren/76.html
+- 第77章：https://ttks.tw/novel/chapters/dafengdagengren/77.html
+- 第78章：https://ttks.tw/novel/chapters/dafengdagengren/78.html
+- 第79章：https://ttks.tw/novel/chapters/dafengdagengren/79.html
+- 第80章：https://ttks.tw/novel/chapters/dafengdagengren/80.html
+- 第81章：https://ttks.tw/novel/chapters/dafengdagengren/81.html
+- 第82章：https://ttks.tw/novel/chapters/dafengdagengren/82.html
+第82章頁尾「下一章」連結已核實指向第83章：https://ttks.tw/novel/chapters/dafengdagengren/83.html（僅核對接續導覽，未計入本批；該章已包含在既有第78–916章的核實紀錄）。閱讀方式：逐頁閱讀 TTKS 完整可見正文，循章末可見連結核對順序、完整頁尾及續章；未以摘要、摘錄或搜尋片段替代，未繞過存取限制，未保存原著全文、引文或劇情摘要。累計完整核實範圍為第1–916章，已補齊第76–77章缺口，無待補章。
+
 - 本次續讀（2026-12-02）：承接 GitHub main 最新核實進度第68章，使用使用者確認可讀的天天看小說（TTKS）閱讀器（https://ttks.tw/novel/chapters/dafengdagengren/index.html），依頁面可見章末導覽完整閱讀第69–75章，共7個連續正文章節。逐章確認章號、完整可見正文及「(本章完)」頁尾，並核對章末下一章連結。章節網址：
 - 第69章：https://ttks.tw/novel/chapters/dafengdagengren/69.html
 - 第70章：https://ttks.tw/novel/chapters/dafengdagengren/70.html
