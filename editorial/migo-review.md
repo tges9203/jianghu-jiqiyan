@@ -262,3 +262,34 @@
 **務必保留：** 第 1 章綺微已在找出口、拿長凳自保；反派場外照樣有自己的事做，「明晚」與窯場下一夜相應，但仍不判定窯場人影是誰。第 6 章掌櫃留下一句警告、不重新別門，勝過替他補一段內心。第 8 章綺微自己撈燈、轉出兄長姓名，奕嵐只披外衣，不搶她的場。第 9 章用陸野的「我未必信得過你」和舊刀寫信任有條件；裴守衡說傷是摔的，也別改成旁人解說。三年前名單、人名與現存人物對不上是懸念，不是這十章的連續性錯誤。
 
 **第二輪已核完：** 第 1–10 章；下一批第 11–20 章。本次只增補獨立審稿紀錄，不改正文、設定或時間軸。
+
+## 第二輪｜第 11–20 章｜2026-12-06（台灣時間）
+
+**底本：** main `bdc1c6631d33ef1baef87b8c9795dbd6166efb0c`。逐章重讀第 11–20 章完整正文，對照第一輪紀錄、世界設定、創作規範及世界時間軸。第 10 章與第 21 章開頭只作接縫核對。不改正文。第一輪三項高優先證據問題均已修；本輪新問題以局部措辭、資訊分級為主。
+
+| 首輪項目 | 判定 | 驗收 |
+|---|---|---|
+| 王七三年前入冊與四十多兩 | **已修** | [第 16 章 L32–48](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/016.txt#L32-L48) 有名額不等於連續三年有名額，更不等於實領；應發金額以「若」為條件，陸野有下一步的續冊與支餉簿。查不到對應的戶籍並未排除世上真有王七。 |
+| 私箋末圖與周阿四 | **已修** | [第 17 章 L23–49](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/017.txt#L23-L49) 以相同驗號「驗水丁」先對上文書，「非是」再作誤認之可能。父親遺言是輔助，不替圖署名。 |
+| 初三落水／初七畫押 | **已修** | [第 17 章 L16–22](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/017.txt#L16-L22) 先把初三帶進讀者視野，[第 20 章 L24–32](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/020.txt#L24-L32) 才揭初七供狀；兩份紙的記載不等於兩件事都真，也不等於已確認按押者。 |
+| 杜奎失蹤日期及七更 | **已修** | [第 11 章 L49–56](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/011.txt#L49-L56) 是八月十六傍晚續守、翌晨才發現；[第 12 章 L19–47](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/012.txt#L19-L47) 以七更指船班末值，側門開著有老韓目擊，開門有小順自述，離開經過無人親見。[第 14 章 L1–13](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/014.txt#L1-L13) 把被帶走留作推測，時間軸已分列。 |
+| 綺微回述密信交付 | **已修** | [第 13 章 L25–43](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/013.txt#L25-L43) 說奕嵐讓陸野帶信去查，而不是奕嵐親手轉交，吻合 [第 10 章 L43–51](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/010.txt#L43-L51)。選擇相信一個人與仍留著秘密，兩者並不矛盾。 |
+| 渡亭轉信、舊龍口船方行程 | **已修** | [第 14 章 L53–58](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/014.txt#L53-L58) 分開渡亭收信與船的接應，[第 15 章 L14–21](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/015.txt#L14-L21) 現場問話和 [第 16 章 L1–7](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/016.txt#L1-L7) 杜奎的受訊說法沒有互斥。誰先知道捕快收信、船為何照來仍待查，不能說兩處必是同一道交接。 |
+| 描信的薄紙、舊龍口與綺微的判斷 | **已修** | [第 18 章 L17–46](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/018.txt#L17-L46) 分開竹紙成品、可能的薄紙中介、接觸時間、地點及動機；[第 19 章 L1–5](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/019.txt#L1-L5) 只說現場白粉看著相像。下方另列如何把描信動作寫得自洽。 |
+| 第 20／21 章撬窗與搜查 | **已修** | [第 20 章 L50–66](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/020.txt#L50-L66) 有兩名差役留在迴廊，也有雨聲遮蔽與傷勢復發；[第 21 章 L1–5](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/021.txt#L1-L5) 補發現窗欞、追進巷子但未捉到人、陸野受罰和返還鑰匙。不是無人發現撬窗。 |
+| 棋局是否合理 | **已修** | [第 19 章 L14–36](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/019.txt#L14-L36) 以雙紅帥、倒扣及棋子排列讀出圖樣，不憑靜態棋盤斷言走過哪一步。綺微隨後查糧倉再返看棋底，沒有只靠童年記憶認定操盤者。 |
+| 信紙試樣、視角、牛肉重梗 | **已修** | [第 11 章 L20–39](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/011.txt#L20-L39) 樣品與信紙分開，復原只就封口說；[第 12 章 L26–40](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/012.txt#L26-L40) 從神情和動作呈現小順嘴硬；[第 13 章 L1–19](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/013.txt#L1-L19) 只留開門驗人一處牛肉梗。 |
+
+### 本輪新增與修訂後的接縫
+
+| 嚴重度 | 定位 | 原因與建議 |
+|---|---|---|
+| 中 | [第 17 章 L1–15](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/017.txt#L1-L15)、[第 17 章 L46–56](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/017.txt#L46-L56)｜**新發現，證詞措辭** | 清芽開場說「十七人的屍格抄本」容易讓她像已拿到每人一份，下一場卻明確只有十六。改「玄錢案現存的屍格抄本」。第 11 章說父親辭差，第 17 章她自己先說辭差、後說被趕；若是被迫請辭，把後一句寫成「名義上是辭的」即可。若刻意等證據翻供，留一個在場反應提示不是漏接。 |
+| 中 | [第 14 章 L47–51](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/014.txt#L47-L51) → [第 17 章 L41–46](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/017.txt#L41-L46)｜**新發現，數量與辨識須拆開** | 老溫說撈到超過十七具，其中好幾具繫漕扣；陸野只接一句「手腕上綁著漕船死扣的麻繩」，容易把兩件事合成十七具以上全有同一扣法。補「其中幾具」，即可保留老溫並未辨認死者。 |
+| 中 | [第 18 章 L17–26](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/018.txt#L17-L26)｜**新發現，驗物演示** | 前一句用厚竹紙不透光辨出不同紙材，後一句卻說把勾好的薄紙直接墊在新紙下就能照見。可補「貼近燈火辨印」並示意淡線從何處可見，或只寫先把輪廓轉到厚竹紙再填墨。紙材未知和截信時間仍保留為推測。 |
+| 中 | [第 14 章 L29–46](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/014.txt#L29-L46) 對 [第 18 章 L9–14](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/018.txt#L9-L14)｜**新發現，可用的方向疑點** | 家書說東去，老溫親眼只見先往上游，舊龍口能否繞往原目的地是他的推測。這可能是先繞道，也可能是寫信者或乘客有意留錯方向。建議在時間軸分記「信上稱東去」「船先逆水」「河灣後未知」；若後面要以方向證明誰搭船，先把三件事分開，不需提前解謎。 |
+| 低 | [第 19 章 L54–58](https://github.com/tges9203/jianghu-jiqiyan/blob/bdc1c6631d33ef1baef87b8c9795dbd6166efb0c/chapters/019.txt#L54-L58)｜**因修訂而新增的條件省略** | 改成「運送紀錄有問題」比說實糧已少好，但「至少兩千石」仍省了第 7 章的前提：帳上那些單據屬同一艘實船。兩千石可以只是超限的帳面疑數；若有另船冒號，糧未必少。綺微此處一句「之前算出的兩千石疑帳」即可承接。 |
+
+**務必保留：** 第 13 章她說「我是選了你」，第 15 章奕嵐選人不選船，她才知道沒有選錯；這是兩章兌現的感情，不宜加旁白解說。老溫確實收銀，又怕小豆子遭殃，兩層動機都留。第 17 章讓顧清芽自己指出十六份是紙、不是十六具遺體，並把調查帶到埋處與家人，不能讓主角替她斷案。玄錢發熱、青火與青光的不明來源仍不判成同一術法；奕嵐無主動施術、傷勢與左臂肋下的幾次牽動一致。
+
+**第二輪已核完：** 第 1–20 章；下一批第 21–30 章。
