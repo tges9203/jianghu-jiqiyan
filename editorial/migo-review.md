@@ -324,3 +324,34 @@
 **務必保留：** 第 24 章綺微攔下奕嵐不是阻止他救人，而是指出這回沒有親眼見到人落水，和第 15 章是兩次不同判斷；這比每次都出劍或每次都忍住有說服力。第 26 章的梅子糖是對小進步的獎勵，不是修為變成了捷徑。第 28 章先問兄長吃飽了沒，把親情放在找答案之前。第 29 章讓奕嵐從想斬契變成先替綺微壓紙，照顧不等於接管；第 30 章讓綺微護在他前面、朱痕未立契，兩人的信任也仍在變化。
 
 **第二輪已核完：** 第 1–30 章；下一批第 31–40 章。本次只增補獨立審稿紀錄。
+
+## 第二輪｜第 31–40 章｜2026-12-06（台灣時間）
+
+**底本：** main `05653a88da265b7fab9f7b90e61aa6ccdbef0936`。逐章重讀第 31–40 章，對照首輪紀錄、世界設定、創作規範及時間軸；第 30、41 章僅用於接縫。本批三項高優先問題均有實質修正；第 32／33 章尚有證據用語該收緊。不改正文。
+
+| 首輪項目 | 判定 | 核對 |
+|---|---|---|
+| 聞潮復外門與強封副庫 | **已修** | [第 31 章 L7–13](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/031.txt#L7-L13) 強封傷人，[第 31 章 L43–49](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/031.txt#L43-L49) 聞潮只復外門、保留氣機通路並留印，兩種動作已分清。朱痕浮在皮肉且未立契，沒有反覆。 |
+| 白燈排列、粥棚收據與舊糧帳 | **部分改善** | [第 32 章 L71–95](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/032.txt#L71-L95) 移除以燈距比船期，[第 33 章 L37–59](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/033.txt#L37-L59) 補陸野送抄件、船號與交割日雙鍵，四百上游交割、三百撥糧、二百六十收據，各有口徑。第 32 章仍一句斷言燈與副契相關，第 33 章仍有把文書相合寫成誘騙已證實的風險，見下。 |
+| 第 37 章兩張藏頁與筆色 | **已修** | [第 37 章 L15–51](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/037.txt#L15-L51) 老溫親分已交出的渡簿原頁與另藏的施米抄頁，自述照抄筆色及圈勾；原紙未見。「無籍」與第十八格僅供比對。 |
+| 小豆子傷勢、陸野去向與醫館留守 | **已修** | [第 31 章 L57–75](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/031.txt#L57-L75) 有腳背磨傷，[第 31 章 L101–111](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/031.txt#L101-L111) 交代陸野沿對岸找人且差役接應；[第 32 章 L41–69](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/032.txt#L41-L69) 處理傷口、留人守醫館。時間軸已修「無恙」，地點欄仍可再精確。 |
+| 兩份七月十九與調令新印 | **已修** | [第 33 章 L21–29](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/033.txt#L21-L29) 分別封存承平二十年船期、今年渡簿與近三日封河令。[第 36 章 L27–47](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/036.txt#L27-L47) 印面式樣、紙面日期、水手說何時收到分列，尚未驗真假。 |
+| 望川橋石釘定位與聞潮接應 | **已修** | [第 35 章 L1–25](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/035.txt#L1-L25) 第三級石階刻痕給定位，落葉給水勢旁證；陸野先約聞潮赴對岸，不是戰後憑空出現。[第 35 章 L45–91](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/035.txt#L45-L91) 綺微先砸裂石釘、奕嵐僅憑一縷真息辨得半寸，力量沒有暴漲。 |
+| 守衡仍活著、雙扣與寧硯供詞 | **已修** | [第 36 章 L49–83](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/036.txt#L49-L83) 家傳繩結勾起希望，綺微同時知道尚未證實平安；寧硯稱人活著、自願留下，沒有代替當面核實。 |
+| 胡三與王七死訊；刺客探息 | **已修** | [第 38 章 L61–91](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/038.txt#L61-L91) 王七的死訊來自他人，胡三沒見屍；[第 39 章 L83–97](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/039.txt#L83-L97) 用符紙支持探息推測，不宣稱已找出操作者或立契。身份仍要靠多份紀錄而非單一句自述。 |
+| 奕嵐赴橋、綺微丟算盤、聞潮離隊 | **已修** | [第 39 章 L1–23](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/039.txt#L1-L23) 約在斷陣殘痕處帶練，有人看護；[第 39 章 L61–81](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/039.txt#L61-L81) 救人損壞常用算盤，[第 39 章 L109–125](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/039.txt#L109-L125) 聞潮持符另查。[第 40 章 L37–47](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/040.txt#L37-L47) 確認缺兩珠，[第 41 章 L1–3](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/041.txt#L1-L3) 翌日修補，不重置道具。 |
+| 吃食、欠帳與贈帕節奏 | **已修** | [第 32 章 L109–145](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/032.txt#L109-L145) 饅頭分半，不再接回牛肉；[第 35 章 L93–113](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/035.txt#L93-L113) 突破笑點留在當下；[第 40 章 L75–125](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/040.txt#L75-L125) 直接落在坦白害怕、她主動贈帕，不必再添價錢。 |
+
+### 本輪新增／仍可收緊
+
+| 程度 | 原文位置 | 原因及最小改法 |
+|---|---|---|
+| 中 | [第 32 章 L77–95](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/032.txt#L77-L95)、[第 33 章 L45–59](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/033.txt#L45-L59) | 調查現在有文書可跟，但綺微從曲紋相似直接說白燈印紋及排列「都與副契有關」，以及從副契、名冊同日同名便替趙小川認定「糧是餌」。前者可改為「有幾處能拿去和副契比」；後者足以疑同一人牽涉借息，但是否同一次按印、本人聽到什麼，還要本人或同批領米者作證。保留 40 石是對帳差額，未見損耗押記不等於米被偷。 |
+| 中 | [第 33 章 L3–11](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/033.txt#L3-L11) | 捕快白燈草圖是事件之後的觀察紀錄，不是第三道參與安排的公文。沈觀舟從三條不同來源疑有切割知情範圍很合理，但「有人把同一件事拆給三處衙門」目前多推了一層。可改成「兩道公文各管一截，白燈卻把它們牽到同一條河上」，或表明他在試探知府而不是宣告查證結果。 |
+| 中 | [第 32 章 L23–38](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/032.txt#L23-L38) 對 [第 31 章 L89–97](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/031.txt#L89-L97)｜**人物舊事回指** | 綺微說「上回她替你治傷」的她是顧清芽；本輪回查此前可見的換藥、重包是綺微做的，聞潮救老溫只護心脈。若確有場外診治，可點明時間；否則以顧清芽曾提醒奕嵐洗掉封脂味，或曾冒險一起查屍格，作為綺微知道她肯幫忙的根據。 |
+| 低 | [第 32 章 L73–85](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/032.txt#L73-L85)、[第 32 章 L21–33](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/032.txt#L21-L33) → [第 37 章 L7–25](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/037.txt#L7-L25)｜**校字與地點** | 「他燈每十盞」刪「他」即可。第 32 章城南醫館拒收後改往城西找顧清芽，第 37 章去看同一名傷者；時間軸地點分別只寫「城南醫館」及「十里渡醫館」，請標清城南拒收、城西收治、十里渡取物是不同節點。 |
+| 低 | [第 35 章 L13–25](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/035.txt#L13-L25)、[第 36 章 L1–15](https://github.com/tges9203/jianghu-jiqiyan/blob/05653a88da265b7fab9f7b90e61aa6ccdbef0936/chapters/036.txt#L1-L15) | 落葉只能顯示哪一枚石釘牽水異常，不能判定它何時添上；保留「可能後添」或補新磨痕即可。橋邊十餘盞燈是破陣後首次明示，若要拿熄滅當證據，可在橋頭先留一筆看得見的燈，不等破陣才引入。 |
+
+**保護的地方：** 第 32 章醫館怕惹事仍遞出布，不寫成所有人都選同一邊；綺微接布致意但不耽擱救人。第 34–35 章的「走在我旁邊」有實際回報，她勘橋、找釘、先砸，奕嵐不是一人解陣。第 36 章她因哥哥總想獨自扛事而生氣，和她盼他平安並不衝突。第 38 章胡三的木牌讓他自己留下名字，別讓主角用推理替他說完。第 40 章的「不用替我裝作什麼都不怕」與贈帕，留在兩人都沒解開案子的這一晚就很好。
+
+**第二輪已核完：** 第 1–40 章；下一批第 41–50 章。
