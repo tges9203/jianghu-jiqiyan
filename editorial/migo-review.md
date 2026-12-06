@@ -355,3 +355,32 @@
 **保護的地方：** 第 32 章醫館怕惹事仍遞出布，不寫成所有人都選同一邊；綺微接布致意但不耽擱救人。第 34–35 章的「走在我旁邊」有實際回報，她勘橋、找釘、先砸，奕嵐不是一人解陣。第 36 章她因哥哥總想獨自扛事而生氣，和她盼他平安並不衝突。第 38 章胡三的木牌讓他自己留下名字，別讓主角用推理替他說完。第 40 章的「不用替我裝作什麼都不怕」與贈帕，留在兩人都沒解開案子的這一晚就很好。
 
 **第二輪已核完：** 第 1–40 章；下一批第 41–50 章。
+
+## 第二輪｜第 41–50 章｜2026-12-06（台灣時間）
+
+**底本：** main `66211f47c114a9c5f03310909f0c7d2b542b1263`。獨立重讀第 41–50 章，對照首輪意見、創作規範、世界設定及時間軸；第 40、51 章僅核接縫。首輪兩項高優先問題均已修，未發現要重排場次的新問題。
+
+| 首輪項目 | 判定 | 驗收 |
+|---|---|---|
+| 賭約、停陣及借帳 | **已修** | [第 43 章 L39–91](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/043.txt#L39-L91) 退注、重試、公開已知／未知、限定抄閱都寫進約，燕離舟當眾履行；[第 44 章 L1–9](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/044.txt#L1-L9) 再交帳。原契、旗光時序及韓不屈目擊支撐停賽，不靠「停陣就不牽」推論所有牽力皆造假，也沒證實誰改旗。 |
+| 禁逆、卸副齒後回轉、硬斷的後果 | **已修** | [第 49 章 L59–85](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/049.txt#L59-L85) 模型真的演出受力與卸力兩種情況，半刻限定單一路水力；真息／活契須先辨、不可套時間。[第 50 章 L35–47](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/050.txt#L35-L47) 灰衣人的話是當年威嚇，林父未驗，少年去向未知。 |
+| 鐵鋪口供及亥時接應 | **已修** | [第 41 章 L33–45](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/041.txt#L33-L45) 有聞潮傳訊、陸野派差役、店伙描鋪記，銅券可流通，未驗針同批。[第 41 章 L77–81](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/041.txt#L77-L81) 約亥時與井欄炭記，[第 45 章 L65–103](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/045.txt#L65-L103) 二人留下記號，陸野循預約找人後再會合。 |
+| 上臺冒險、認輸及第四劍 | **已修** | [第 42 章 L73–105](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/042.txt#L73-L105) 奕嵐說明想學劍也要看旗，設退出訊號；[第 42 章 L171–205](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/042.txt#L171-L205) 韓同意只取肩側並收住，[第 42 章 L223–233](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/042.txt#L223-L233) 綺微舉掌他確實垂劍；[第 45 章 L69–81](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/045.txt#L69-L81) 她事後仍可質疑他不該拿命試。 |
+| 驗息、附刃與通脈差距 | **已修** | [第 42 章 L63–69](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/042.txt#L63-L69) 附刃非遠放劍氣，[第 42 章 L81–87](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/042.txt#L81-L87) 驗息微亮、兩試才過；[第 43 章 L107–151](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/043.txt#L107-L151) 三影是尚可變換的劍路，奕嵐無陣仍敗，沒有突然回滿真息；薦書只是來年代遞名帖的承諾。 |
+| 案件日期、牌號與貨運配對 | **已修** | [第 44 章 L11–25](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/044.txt#L11-L25) 已用預抄日期核對入城欄，保留不合一筆，且報案日不必等於失蹤日；[第 44 章 L37–45](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/044.txt#L37-L45) 留完整編號、刀痕及攤位，末兩位不作辨人。[第 47 章 L63–75](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/047.txt#L63-L75) 抵城／轉倉分開，車號或押記仍待查。 |
+| 紙鶴來源、試飛及兩個消息人物 | **已修** | [第 46 章 L15–47](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/046.txt#L15-L47) 無樓印與憑條、移錢只是初驗，單獨包起；[第 46 章 L63–89](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/046.txt#L63-L89) 先定退路、不跟飛，另見紅線與孔。獨眼攤主與左眉有白疤的葛婆是兩人，示警、探查、燕離舟知否仍未定。 |
+| 地脈回照、因果與姓名 | **已修** | [第 47 章 L47–57](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/047.txt#L47-L57) 以相近枯葉分有息／無息，灰石只助辨氣（[第 47 章 L81–91](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/047.txt#L81-L91)）；[第 48 章 L59–85](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/048.txt#L59-L85) 回照只證三處改向、亮點不等於確定契數；[第 48 章 L93–109](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/048.txt#L93-L109) 亭圖觸山門燈與觀主如何知姓是兩件事。 |
+| 笑梗、對白主語與情感 | **已修** | [第 45 章 L25–53](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/045.txt#L25-L53) 保留不會修但會撐傘，[第 47 章 L93–111](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/047.txt#L93-L111) 以數息、添油、乾果代替反覆計價；[第 49 章 L17–29](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/049.txt#L17-L29) 只描一次林雀不怕生；[第 50 章 L63–95](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/050.txt#L63-L95) 父女和解時說話人清楚。提藥帳仍有角色分工功能，不必一律禁用。 |
+
+### 本輪新增的小接縫
+
+| 程度 | 定位 | 問題與建議 |
+|---|---|---|
+| 中 | [第 49 章 L47–55](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/049.txt#L47-L55)、[第 49 章 L87–110](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/049.txt#L87-L110) 對 [第 50 章 L13–43](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/050.txt#L13-L43) | 林雀先說三年前那批輪是爹造的，後說「那些輪子是我們兩個一道修的」「這三年修輪子的都是我」。讀者會以為她三年都有進黑水崖維修實物，與此時才知道用途的反應打架。只需交代她是替爹在作坊補圖、試齒或做替件，還是曾被帶去現場卻未見活契。這會改變她能帶路、能認現況的可信範圍，不要削弱她的手藝。 |
+| 中 | [第 43 章 L39–51](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/043.txt#L39-L51) 對 [第 43 章 L167–185](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/043.txt#L167-L185) | 契上輸了便有薪抄帳一年，離開依契賠銀；事後另聘「替白鷺樓管帳」是兩件事。現在「月銀比尋常帳房十年所得還多」既未見具體出價，又緊貼賭約，易被讀成拿前一個薪資條件再次兜售。加一句「不是方才的抄帳差事」；若燕是故意拿巨額利誘，讓他開實價，否則可只說高過尋常管帳。不要改成綺微不愛錢。 |
+| 低 | [第 47 章 L47–55](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/047.txt#L47-L55) | 第一片沒說渡息的葉子接觸槽口便被捲走；第二片無息葉在槽外半尺只隨風動。兩個位置恰好說明對照做的是「隔空牽引」，不是證明槽口永遠吞不下普通物；葛婆補半句分清槽口與半尺之外即可。 |
+| 低 | [第 41 章 L47–59](https://github.com/tges9203/jianghu-jiqiyan/blob/66211f47c114a9c5f03310909f0c7d2b542b1263/chapters/041.txt#L47-L59) | 「青州百姓只認前三折」超出當事人現有把握。建議限成「我們手上從明面收來的幾張商單都只有前三折」，照樣能讓完整印成為引人赴會的訊號。 |
+
+**不要剪：** 韓不屈不用陣照樣贏，一劍勝過再添一長段修為介紹。燕離舟既護樓又需要查自己的貨，留他不肯把猜測當證據的場外一句。第 45 章一朵沾泥山梔入帳，綺微沒寫誰送，情意已夠。第 50 章林雀理解父親為何拿錢，仍問那個少年怎麼辦；綺微也沒有替林父免責。這兩段比直說門派、官府、商人好壞更能立住世界。
+
+**第二輪已核完：** 第 1–50 章；下一批第 51–60 章。只增補獨立審稿紀錄。
