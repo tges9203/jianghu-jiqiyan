@@ -293,3 +293,34 @@
 **務必保留：** 第 13 章她說「我是選了你」，第 15 章奕嵐選人不選船，她才知道沒有選錯；這是兩章兌現的感情，不宜加旁白解說。老溫確實收銀，又怕小豆子遭殃，兩層動機都留。第 17 章讓顧清芽自己指出十六份是紙、不是十六具遺體，並把調查帶到埋處與家人，不能讓主角替她斷案。玄錢發熱、青火與青光的不明來源仍不判成同一術法；奕嵐無主動施術、傷勢與左臂肋下的幾次牽動一致。
 
 **第二輪已核完：** 第 1–20 章；下一批第 21–30 章。
+
+## 第二輪｜第 21–30 章｜2026-12-06（台灣時間）
+
+**底本：** main `2c46a753569ebc117404d6d1ff5a4ce0671acae1`。逐章重讀第 21–30 章，核對第一輪紀錄、世界設定、創作規範與時間軸；第 20、31 章只作接縫對照。首輪三個高優先證據問題均已修，沒有新增需要重排故事的問題。
+
+| 第一輪回查 | 判定 | 驗收 |
+|---|---|---|
+| 半枚玄錢與拓印拼出了什麼 | **已修** | [第 21 章 L46–58](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/021.txt#L46-L58) 是實物與紙上背面輪廓、外圈斷紋相接；小玄字不變。光確有反應，不證明紙拓取自另一半，也不確定誰持有另一半。 |
+| 白燈目擊與紅燈假供詞 | **已修** | [第 22 章 L135–146](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/022.txt#L135-L146) 明確排除老馬供詞，只讓孫大娘與小豆子的真實見聞可能共存。[第 22 章 L87–101](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/022.txt#L87-L101) 夜船逆水是現象，不能把三次不同時地的見聞定成同一趟。 |
+| 第 24／27 章不明船期、災前日期與粥棚按印 | **已修** | [第 24 章 L29–53](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/024.txt#L29-L53) 只由能數的鈴律找到錯拍；[第 27 章 L69–82](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/027.txt#L69-L82) 按印轉借米是綺微的待驗假說；[第 29 章 L33–45](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/029.txt#L33-L45) 才出現可抄的趙小川副契。官糧、粥棚的米和契紙是否同批仍待查。 |
+| 原件、抄件與接應 | **已修** | [第 22 章 L51–83](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/022.txt#L51-L83) 前兩頁原帳交陸野，第三頁拓印原紙隨綺微，供陸野的抄件刪線人姓名；卯時未見便沿河找，陸野未上船。渡亭紙條未署名，不寫成老溫親筆。[第 30 章 L1–5](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/030.txt#L1-L5) 確實讓聞潮看見帶印原紙。 |
+| 兩次鎖刃、棋盤路線與陣鑰層級 | **已修** | [第 23 章 L89–107](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/023.txt#L89-L107) 比出手勢與燈暗兩種解除時點；[第 25 章 L5–35](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/025.txt#L5-L35) 舊圖明確是綺微抄畫的棋盤水路，竹牌、黃符只開暗河外道；[第 30 章 L13–35](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/030.txt#L13-L35) 另一半識門牽涉主陣，非眼前外道的必要條件。第四影能彈回銅錢，仍不是單靠顏色定性。 |
+| 綺微回指親歷、初感真息 | **已修** | [第 26 章 L49–73](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/026.txt#L49-L73) 改用她親見的舊龍口救人，不再把窯場獨鬥當共同經歷；[第 26 章 L83–109](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/026.txt#L83-L109) 只感到一縷氣便散，[第 27 章 L165–175](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/027.txt#L165-L175) 仍未正式引息。救人回憶在同段重複，見下。 |
+| 外環受力、限位楔 | **已修** | [第 28 章 L39–69](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/028.txt#L39-L69) 看出新磨痕、推測外力，再由聞潮實驗與寧硯驗盤；不是抓到破壞者。[第 28 章 L107–115](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/028.txt#L107-L115) 楔僅可從外側解除，先限制開度，不定原用意。 |
+| 一百三十七份副契、十一份／七份疑件 | **已修** | [第 29 章 L59–81](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/029.txt#L59-L81) 有籠底籤及四人分工、近半時辰清點，細紋比對只算初核；[第 29 章 L131–143](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/029.txt#L131-L143) 原契放回、抄件收妥。份數、異名疑同印、同名異印三者不可直接換算成受害人數。 |
+| 護息符、姓氏與立契；第一次碰錢 | **已修** | [第 30 章 L85–105](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/030.txt#L85-L105) 奕嵐只拿出符，並非自行激發；[第 30 章 L121–153](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/030.txt#L121-L153) 姓在灰裡成形，牆上的格仍未填實，掌心留痕不等於成契。[第 31 章 L19–33](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/031.txt#L19-L33) 查腕補足皮肉與氣海的差別。第一次碰錢的回想已回到劍震。 |
+| 重複欠帳、感情節奏 | **部分改善** | 第 22 章船票、第 24 章誤說婚嫁、第 28 章理劍穗各有不同作用，現存第 29–30 章免費符仍是伏筆回收。第 23、26–28 章仍多次以記帳、收費或欠一文收尾，不都需要剪；優先清理第 27 章末不再接得上的金額梗。 |
+
+### 新問題與最佳保留項
+
+| 嚴重度 | 原文定位 | 原因和建議 |
+|---|---|---|
+| 中 | [第 29 章 L39–55](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/029.txt#L39-L55) → [第 30 章 L59–83](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/030.txt#L59-L83) | 聞潮說「血印只是認息的引子」，但趙小川那份眼下只明示「指印」；紙上印紋相似也不等於陣已驗得同一活人的氣。補一句「我說的是主契收的血息；眼前紙印尚不知是否驗過」，或讓綺微追問，保留換名方式待查。不把指印相似升成術法證明。 |
+| 低 | [第 27 章 L175–185](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/027.txt#L175-L185)｜**修訂後的對白斷口** | 綺微說前頭黑、別走散，奕嵐忽然答「那可是個大數目」，前一句沒提錢、債或量。「知道就好」也失去對象。建議拿掉後兩句，直接接河聲及斷碑，讓「別走散」成為自然回音。 |
+| 低 | [第 26 章 L47–67](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/026.txt#L47-L67) 對 [第 15 章 L43–59](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/015.txt#L43-L59)｜**修訂後的重複回指** | 前後只隔十行，兩次提奕嵐救完杜奎自稱只喝幾口河水，第 15 章也沒直接寫出這句話。留下綺微親見他咳、肋下痛還硬撐即可，讓「你自己在砍自己」更乾脆。 |
+| 低 | [第 23 章 L43–53](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/023.txt#L43-L53) → [第 23 章 L105–125](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/023.txt#L105-L125) | 同一枚有缺口的銅錢先在桌上、入掌、收起割手，又寫「從荷包取出那枚」。過程可成立，但它有驗物用途，改成「把方才那枚缺口銅錢遞給他」可免讀成另一枚。 |
+| 低 | [第 28 章 L59–75](https://github.com/tges9203/jianghu-jiqiyan/blob/2c46a753569ebc117404d6d1ff5a4ce0671acae1/chapters/028.txt#L59-L75) | 聞潮對綺微的肯定接連兩句都用「不懂符，卻懂……」。留一個就夠；保住綺微先看水磨道理、聞潮實測、寧硯驗盤三人分工。 |
+
+**務必保留：** 第 24 章綺微攔下奕嵐不是阻止他救人，而是指出這回沒有親眼見到人落水，和第 15 章是兩次不同判斷；這比每次都出劍或每次都忍住有說服力。第 26 章的梅子糖是對小進步的獎勵，不是修為變成了捷徑。第 28 章先問兄長吃飽了沒，把親情放在找答案之前。第 29 章讓奕嵐從想斬契變成先替綺微壓紙，照顧不等於接管；第 30 章讓綺微護在他前面、朱痕未立契，兩人的信任也仍在變化。
+
+**第二輪已核完：** 第 1–30 章；下一批第 31–40 章。本次只增補獨立審稿紀錄。
