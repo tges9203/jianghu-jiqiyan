@@ -235,3 +235,30 @@
 - [第97章 L87–105](https://github.com/tges9203/jianghu-jiqiyan/blob/b868a92aa03d95f1d0b12fe0a97d360c1f85906d/chapters/097.txt#L87-L105)、[第99章 L171–225](https://github.com/tges9203/jianghu-jiqiyan/blob/b868a92aa03d95f1d0b12fe0a97d360c1f85906d/chapters/099.txt#L171-L225)：綺微獨立買鏡、試出照不到青帖，看到戒指也先問怎麼回來。兩人可為機緣高興，不等於忘了西陵；章尾韓不屈記周禮口述，讓兩條線同時往前。
 
 **留待後續，不判為漏洞：** 馮照實際管轄與長明司分層知情、許停雲行蹤、滿兒未銷的工籍、清渠坊餘五人與偏殿所見、刻版實際用途、紙眼如何補「奕」字。[時間軸 L264–270](https://github.com/tges9203/jianghu-jiqiyan/blob/b868a92aa03d95f1d0b12fe0a97d360c1f85906d/world-timeline.md#L264-L270) 可把署名作「本人獲救後獲支持，三村簽押由見證及印核一部分」逐步更新；[時間軸 L298–302](https://github.com/tges9203/jianghu-jiqiyan/blob/b868a92aa03d95f1d0b12fe0a97d360c1f85906d/world-timeline.md#L298-L302) 補上商號只是回報發車、追兵尚未回報到誰，維持未知。**第一輪新版第 1–99 章全部完成；第二輪從第 1–10 章起，以最新 main 驗收，不將未修訂或未重讀的地方算作已修。**
+
+## 第二輪｜第 1–10 章｜2026-12-06（台灣時間）
+
+**底本：** main `3538a5034b80831aaa4a51861b348302e7dcea22`。逐章重讀第 1–10 章完整正文，對照第一輪原報告、現行世界設定、創作規範、世界時間軸，以及第 11–12 章的守門承接。第 11–12 章不計入本批。第一輪的兩項高優先問題均已處理；本批未發現需重排情節的高嚴重度問題。
+
+| 回查項目 | 判定 | 依據與建議 |
+|---|---|---|
+| 第 7 章的單據、冒號與兩千石 | **已修** | [第 7 章 L8–34](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/007.txt#L8-L34) 明確是上游交割單。重複開單和冒號仍可能，曲紋五張沒有跟疑數五筆畫等號，兩千石也不是已證失糧。下方另列官印是新一層辨識問題，不影響此項驗收。 |
+| 第 10 章的路引日期、路線與身分 | **已修** | [第 10 章 L13–31](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/010.txt#L13-L31) 把七月十九明定為簽發日，綺微問起程日而不替對方回答。缺關印指向未循常規或假引，不能單獨證明沒走水路；身貌、舊疤、青字和畫像合力推疑，[第 10 章 L55–57](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/010.txt#L55-L57) 又把認名和其餘供詞分開。 |
+| 陸野借刀的理由 | **已修** | [第 9 章 L33–41](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/009.txt#L33-L41) 明說奕嵐沒有順著陸野把另外兩人定成說謊，吻合 [第 3 章 L27–53](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/003.txt#L27-L53)。老馬是先被問時地、再親口承認，未以奕嵐的單一目擊直接定案。 |
+| 杜奎為何留在客棧、何時有人盯 | **已修** | [第 10 章 L50–54](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/010.txt#L50-L54) 有無權扣押、有意等聯絡人及上午即派人等三層；[第 11 章 L50–51](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/011.txt#L50-L51) 交代續守，[第 12 章 L20–25](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/012.txt#L20-L25) 才指出另一出口，並非從頭無人看守，也不是事後替陸野卸責。 |
+| 凡人能否碰觸符器、傷勢是否連續 | **已修** | [第 1 章 L7–8](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/001.txt#L7-L8) 把修行門檻限於自行馭物和主動施符；[第 1 章 L132–137](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/001.txt#L132-L137) 仍只是劍一震，[第 2 章 L65–75](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/002.txt#L65-L75) 與 [第 4 章 L65–71](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/004.txt#L65-L71) 均保留異象成因未明，[第 10 章 L45–50](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/010.txt#L45-L50) 明寫奕嵐不會辨符。[第 6 章 L2–9](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/006.txt#L2-L9) 的右手與肋痛、[第 8 章 L21–26](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/008.txt#L21-L26) 的左臂挨撞，都不是遇事臨時想起的傷。 |
+| 查簿、試字與地窖是不是連續碰巧得手 | **已修** | [第 2 章 L25–35](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/002.txt#L25-L35) 有老卒伸手又收回的可見選擇；[第 5 章 L30–51](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/005.txt#L30-L51) 留別人代記與掌櫃反應兩種強度；[第 6 章 L38–62](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/006.txt#L38-L62) 以明顯知道有人來過與是否看見是誰分開。不補老卒或掌櫃的真動機，反而好看。 |
+| 牛肉梗重複與情緒轉場 | **已修** | [第 4 章 L45–48](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/004.txt#L45-L48) 不再用欠帳抵銷綺微的關心，[第 8 章 L1–6](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/008.txt#L1-L6) 換成小豆子答謝，[第 7 章 L1–20](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/007.txt#L1-L20) 用算盤和彈弓寫兩人差異。[第 5 章 L49–57](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/005.txt#L49-L57) 的酒錢仍有功能，讓掌櫃寧願賠一壺也要趕人走，不必再剪。 |
+
+### 本輪新增與修訂後的小接縫
+
+| 嚴重度 | 位置及判定 | 問題與最小修改 |
+|---|---|---|
+| 中 | [第 9 章 L42–46](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/009.txt#L42-L46)｜**因跨章修訂而新增的證據措辭問題** | 十二待斬、五人據說落水與後文相容。陸野在外圍看不清各人的臉，卻先說刑官已「驗明正身」；後者是把公家程序當成已證身分。改成「刑官照冊點名驗身；我親眼見行刑，沒看清被斬的是誰」，五人仍標成轉述。保留十二與五，不必推翻他的刑場經驗。 |
+| 中 | [第 6 章 L33–37](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/006.txt#L33-L37) → [第 7 章 L8–33](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/007.txt#L8-L33)｜**新發現，非定案漏洞** | 第 6 章看見各貨行朱印，第 7 章另說官印可作假，但沒有指給讀者看哪處是收貨官印、哪處是糧行印或船記。三者可以並存，特別是「同一印記」有用來判定重複的功能。補一個印位或稱呼即可，不必寫成關印全假；朱砂曲紋仍單列。 |
+| 中 | [第 9 章 L51–57](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/009.txt#L51-L57) → [第 10 章 L1–2](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/010.txt#L1-L2)｜**新發現，地點標籤可統一** | 「城南通津客棧」可能只是方位，「南門外」則明確在城外，不是硬矛盾。後續要靠客棧後院、巷子和柴門追查，建議首次明寫「南門外的通津客棧」，時間軸保留同一稱呼。 |
+| 低 | [第 10 章 L59–61](https://github.com/tges9203/jianghu-jiqiyan/blob/3538a5034b80831aaa4a51861b348302e7dcea22/chapters/010.txt#L59-L61)｜**新發現，校字** | 結尾「出去。。」重了一個句號，刪一個即可。 |
+
+**務必保留：** 第 1 章綺微已在找出口、拿長凳自保；反派場外照樣有自己的事做，「明晚」與窯場下一夜相應，但仍不判定窯場人影是誰。第 6 章掌櫃留下一句警告、不重新別門，勝過替他補一段內心。第 8 章綺微自己撈燈、轉出兄長姓名，奕嵐只披外衣，不搶她的場。第 9 章用陸野的「我未必信得過你」和舊刀寫信任有條件；裴守衡說傷是摔的，也別改成旁人解說。三年前名單、人名與現存人物對不上是懸念，不是這十章的連續性錯誤。
+
+**第二輪已核完：** 第 1–10 章；下一批第 11–20 章。本次只增補獨立審稿紀錄，不改正文、設定或時間軸。
